@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | ابتسامة</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="admin-body">
+
+    <!-- ADMIN HEADER -->
+    <header>
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">
+                🦷 ابتسامة
+                <span>ADMIN PANEL</span>
+            </a>
+
+            <a href="index.html" class="login-btn">
+                العودة للموقع
+            </a>
+
+        </div>
+    </header>
+
+
+    <!-- LOGIN SECTION -->
+    <section class="admin-login">
+
+        <div class="login-card">
+
+            <div class="login-icon">🔐</div>
+
+            <h1>مرحبًا بك في لوحة التحكم</h1>
+
+            <p>قم بتسجيل الدخول لإدارة العيادة</p>
+
+            <form action="#" method="get">
+
+                <label for="username">اسم المستخدم</label>
+
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="أدخل اسم المستخدم"
+                    required
+                >
+
+                <label for="password">كلمة المرور</label>
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="أدخل كلمة المرور"
+                    required
+                >
+
+                <button type="submit" class="main-btn">
+                    تسجيل الدخول
+                </button>
+
+            </form>
+
+            <a href="index.html" class="back-link">
+                العودة إلى الصفحة الرئيسية
+            </a>
+
+            <!-- <p class="demo-note">
+                هذه واجهة تجريبية فقط وليست نظام تسجيل دخول فعليًا.
+            </p> -->
+
+        </div>
+
+    </section>
+
+
+    <!-- DASHBOARD PREVIEW -->
+    <section class="admin-dashboard">
+
+        <div class="container">
+
+            <div class="dashboard-heading">
+
+                <div>
+                    <span class="section-label">ADMINISTRATION</span>
+                    <h1>لوحة إدارة العيادة</h1>
+                    <p>نظرة عامة على بيانات العيادة</p>
+                </div>
+
+                <!-- <span class="demo-badge">DEMO DASHBOARD</span> -->
+
+            </div>
+
+
+            <!-- STATISTICS -->
+            <div class="dashboard-stats">
+
+                <div class="dashboard-card">
+                    <span>👥</span>
+                    <p>إجمالي المرضى</p>
+                    <h2>850</h2>
+                </div>
+
+                <div class="dashboard-card">
+                    <span>📅</span>
+                    <p>الحجوزات</p>
+                    <h2>125</h2>
+                </div>
+
+                <div class="dashboard-card">
+                    <span>👨‍⚕️</span>
+                    <p>عدد الأطباء</p>
+                    <h2>3</h2>
+                </div>
+
+                <div class="dashboard-card">
+                    <span>🦷</span>
+                    <p>الخدمات</p>
+                    <h2>8</h2>
+                </div>
+
+            </div>
+
+
+            <!-- BOOKINGS TABLE -->
+            <div class="dashboard-section">
+
+                <h2>آخر الحجوزات</h2>
+
+                <div class="table-scroll">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>اسم المريض</th>
+                                <th>رقم الهاتف</th>
+                                <th>الخدمة</th>
+                                <th>التاريخ</th>
+                                <th>الحالة</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>سارة محمد</td>
+                                <td>01012345678</td>
+                                <td>تنظيف الأسنان</td>
+                                <td>2026/12/02</td>
+                                <td><span class="status confirmed">مؤكد</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>أحمد علي</td>
+                                <td>01112345678</td>
+                                <td>حشو تجميلي</td>
+                                <td>2026/12/03</td>
+                                <td><span class="status pending">قيد المراجعة</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>منى خالد</td>
+                                <td>01212345678</td>
+                                <td>تقويم الأسنان</td>
+                                <td>2026/12/04</td>
+                                <td><span class="status confirmed">مؤكد</span></td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+
+            <!-- MANAGEMENT CARDS -->
+            <div class="management-grid">
+
+                <div class="management-card">
+                    <h2>👨‍⚕️ إدارة الأطباء</h2>
+                    <p>إضافة بيانات الأطباء وتخصصاتهم وتعديلها.</p>
+                    <span>إدارة الأطباء</span>
+                </div>
+
+                <div class="management-card">
+                    <h2>🦷 إدارة الخدمات</h2>
+                    <p>عرض الخدمات الطبية وإضافة خدمات جديدة.</p>
+                    <span>إدارة الخدمات</span>
+                </div>
+
+                <div class="management-card">
+                    <h2>📅 إدارة الحجوزات</h2>
+                    <p>متابعة طلبات الحجز ومواعيد المرضى.</p>
+                    <span>إدارة الحجوزات</span>
+                </div>
+
+            <!-- </div>
+
+            <p class="dashboard-note">
+                جميع البيانات المعروضة في هذه اللوحة بيانات تجريبية.
+                وظائف الإدارة تحتاج إلى JavaScript وقاعدة بيانات.
+            </p>
+
+        </div> -->
+
+    </section>
+
+
+    <footer>
+        <div class="copyright">
+            © 2026 عيادة ابتسامة - Admin Panel
+        </div>
+    </footer>
+
+</body>
+</html>
