@@ -5,17 +5,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Admin Dashboard | ابتسامة</title>
+    <title>لوحة تحكم ابتسامة</title>
 
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="admin.css">
 
     <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body class="admin-body">
 
-    <!-- ADMIN HEADER -->
-    <header>
+    <!-- LOGIN HEADER -->
+    <header class="admin-header">
         <div class="container navbar">
 
             <a href="index.html" class="logo">
@@ -23,15 +24,13 @@
                 <span>ADMIN PANEL</span>
             </a>
 
-            <a href="index.html" class="login-btn">
-                العودة للموقع
-            </a>
+            <a href="index.html" class="login-btn">العودة للموقع</a>
 
         </div>
     </header>
 
 
-    <!-- LOGIN SECTION -->
+    <!-- LOGIN -->
     <section class="admin-login">
 
         <div class="login-card">
@@ -39,28 +38,17 @@
             <div class="login-icon">🔐</div>
 
             <h1>مرحبًا بك في لوحة التحكم</h1>
-
             <p>قم بتسجيل الدخول لإدارة العيادة</p>
 
             <form action="#" method="get">
 
                 <label for="username">اسم المستخدم</label>
-
-                <input
-                    type="text"
-                    id="username"
-                    placeholder="أدخل اسم المستخدم"
-                    required
-                >
+                <input type="text" id="username"
+                    placeholder="أدخل اسم المستخدم" required>
 
                 <label for="password">كلمة المرور</label>
-
-                <input
-                    type="password"
-                    id="password"
-                    placeholder="أدخل كلمة المرور"
-                    required
-                >
+                <input type="password" id="password"
+                    placeholder="أدخل كلمة المرور" required>
 
                 <button type="submit" class="main-btn">
                     تسجيل الدخول
@@ -72,30 +60,96 @@
                 العودة إلى الصفحة الرئيسية
             </a>
 
-            <!-- <p class="demo-note">
-                هذه واجهة تجريبية فقط وليست نظام تسجيل دخول فعليًا.
-            </p> -->
-
         </div>
 
     </section>
 
 
-    <!-- DASHBOARD PREVIEW -->
+    <!-- DASHBOARD -->
     <section class="admin-dashboard">
 
-        <div class="container">
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
 
-            <div class="dashboard-heading">
+            <div class="sidebar-logo">
+                <span class="sidebar-icon">🦷</span>
+                <div>
+                    <h2>ابتسامة</h2>
+                    <p>لوحة الإدارة</p>
+                </div>
+            </div>
+
+            <p class="sidebar-title">القائمة الرئيسية</p>
+
+            <nav class="sidebar-menu">
+
+                <a href="#" class="sidebar-link active">
+                    <span>▦</span>
+                    الرئيسية
+                </a>
+
+                <a href="#bookings" class="sidebar-link">
+                    <span>📅</span>
+                    الحجوزات
+                </a>
+
+                <a href="#doctors" class="sidebar-link">
+                    <span>👨‍⚕️</span>
+                    الأطباء
+                </a>
+
+                <a href="#services" class="sidebar-link">
+                    <span>🦷</span>
+                    الخدمات
+                </a>
+
+                <a href="#patients" class="sidebar-link">
+                    <span>👥</span>
+                    المرضى
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a href="index.html" class="sidebar-link">
+                    <span>↩</span>
+                    العودة للموقع
+                </a>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="dashboard-content">
+
+            <!-- TOP BAR -->
+            <div class="dashboard-topbar">
 
                 <div>
-                    <span class="section-label">ADMINISTRATION</span>
-                    <h1>لوحة إدارة العيادة</h1>
-                    <p>نظرة عامة على بيانات العيادة</p>
+                    <p class="welcome-text">مرحبًا بك مرة أخرى 👋</p>
+                    <h1>لوحة التحكم</h1>
                 </div>
 
-                <!-- <span class="demo-badge">DEMO DASHBOARD</span> -->
+                <div class="admin-profile">
+                    <div class="admin-avatar">A</div>
+                    <div>
+                        <h3>Admin</h3>
+                        <p>مدير العيادة</p>
+                    </div>
+                </div>
 
+            </div>
+
+
+            <!-- PAGE INTRO -->
+            <div class="dashboard-intro">
+                <div>
+                    <h2>نظرة عامة</h2>
+                    <p>تابع أداء العيادة وإدارة بياناتها من مكان واحد.</p>
+                </div>
+
+                <span class="today-date">ديسمبر 2026</span>
             </div>
 
 
@@ -103,36 +157,55 @@
             <div class="dashboard-stats">
 
                 <div class="dashboard-card">
-                    <span>👥</span>
-                    <p>إجمالي المرضى</p>
+                    <div class="stat-top">
+                        <span class="stat-icon patients-icon">👥</span>
+                        <span class="stat-label">إجمالي المرضى</span>
+                    </div>
                     <h2>850</h2>
+                    <p>مريض مسجل</p>
                 </div>
 
                 <div class="dashboard-card">
-                    <span>📅</span>
-                    <p>الحجوزات</p>
+                    <div class="stat-top">
+                        <span class="stat-icon bookings-icon">📅</span>
+                        <span class="stat-label">الحجوزات</span>
+                    </div>
                     <h2>125</h2>
+                    <p>إجمالي الحجوزات</p>
                 </div>
 
                 <div class="dashboard-card">
-                    <span>👨‍⚕️</span>
-                    <p>عدد الأطباء</p>
-                    <h2>3</h2>
+                    <div class="stat-top">
+                        <span class="stat-icon doctors-icon">👨‍⚕️</span>
+                        <span class="stat-label">الأطباء</span>
+                    </div>
+                    <h2>10</h2>
+                    <p>طبيب بالعيادة</p>
                 </div>
 
                 <div class="dashboard-card">
-                    <span>🦷</span>
-                    <p>الخدمات</p>
+                    <div class="stat-top">
+                        <span class="stat-icon services-icon">🦷</span>
+                        <span class="stat-label">الخدمات</span>
+                    </div>
                     <h2>8</h2>
+                    <p>خدمات طبية</p>
                 </div>
 
             </div>
 
 
-            <!-- BOOKINGS TABLE -->
-            <div class="dashboard-section">
+            <!-- BOOKINGS -->
+            <div class="dashboard-section" id="bookings">
 
-                <h2>آخر الحجوزات</h2>
+                <div class="section-heading">
+                    <div>
+                        <h2>آخر الحجوزات</h2>
+                        <p>متابعة أحدث طلبات الحجز</p>
+                    </div>
+
+                    <a href="#bookings" class="view-all">عرض الكل ←</a>
+                </div>
 
                 <div class="table-scroll">
 
@@ -154,7 +227,7 @@
                                 <td>سارة محمد</td>
                                 <td>01012345678</td>
                                 <td>تنظيف الأسنان</td>
-                                <td>2026/12/02</td>
+                                <td>02/12/2026</td>
                                 <td><span class="status confirmed">مؤكد</span></td>
                             </tr>
 
@@ -162,7 +235,7 @@
                                 <td>أحمد علي</td>
                                 <td>01112345678</td>
                                 <td>حشو تجميلي</td>
-                                <td>2026/12/03</td>
+                                <td>03/12/2026</td>
                                 <td><span class="status pending">قيد المراجعة</span></td>
                             </tr>
 
@@ -170,7 +243,7 @@
                                 <td>منى خالد</td>
                                 <td>01212345678</td>
                                 <td>تقويم الأسنان</td>
-                                <td>2026/12/04</td>
+                                <td>04/12/2026</td>
                                 <td><span class="status confirmed">مؤكد</span></td>
                             </tr>
 
@@ -183,42 +256,52 @@
             </div>
 
 
-            <!-- MANAGEMENT CARDS -->
+            <!-- MANAGEMENT -->
+            <div class="management-heading">
+                <h2>إدارة العيادة</h2>
+                <p>الوصول السريع إلى أقسام الإدارة</p>
+            </div>
+
             <div class="management-grid">
 
-                <div class="management-card">
-                    <h2>👨‍⚕️ إدارة الأطباء</h2>
-                    <p>إضافة بيانات الأطباء وتخصصاتهم وتعديلها.</p>
-                    <span>إدارة الأطباء</span>
-                </div>
+                <a href="doctors.html" class="management-card" id="doctors">
+                    <div class="management-icon">👨‍⚕️</div>
+                    <h3>إدارة الأطباء</h3>
+                    <p>عرض بيانات الأطباء وتخصصاتهم.</p>
+                    <span>عرض الأطباء ←</span>
+                </a>
 
-                <div class="management-card">
-                    <h2>🦷 إدارة الخدمات</h2>
-                    <p>عرض الخدمات الطبية وإضافة خدمات جديدة.</p>
-                    <span>إدارة الخدمات</span>
-                </div>
+                <a href="index.html#services" class="management-card" id="services">
+                    <div class="management-icon">🦷</div>
+                    <h3>إدارة الخدمات</h3>
+                    <p>عرض الخدمات الطبية المتاحة بالعيادة.</p>
+                    <span>عرض الخدمات ←</span>
+                </a>
 
-                <div class="management-card">
-                    <h2>📅 إدارة الحجوزات</h2>
+                <a href="#bookings" class="management-card" id="patients">
+                    <div class="management-icon">📅</div>
+                    <h3>إدارة الحجوزات</h3>
                     <p>متابعة طلبات الحجز ومواعيد المرضى.</p>
-                    <span>إدارة الحجوزات</span>
-                </div>
+                    <span>عرض الحجوزات ←</span>
+                </a>
 
-            <!-- </div>
+            </div>
 
-            <p class="dashboard-note">
-                جميع البيانات المعروضة في هذه اللوحة بيانات تجريبية.
-                وظائف الإدارة تحتاج إلى JavaScript وقاعدة بيانات.
-            </p>
 
-        </div> -->
+            <!-- NOTE -->
+            <div class="dashboard-note">
+                <span>ℹ️</span>
+                البيانات المعروضة تجريبية، ووظائف الإدارة الفعلية تحتاج إلى ربط بقاعدة بيانات وبرمجة إضافية.
+            </div>
+
+        </main>
 
     </section>
 
 
     <footer>
         <div class="copyright">
-            © 2026 عيادة ابتسامة - Admin Panel
+            © 2026 عيادة ابتسامة - جميع الحقوق محفوظة
         </div>
     </footer>
 
