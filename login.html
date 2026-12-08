@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>تسجيل الدخول | ابتسامة</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Login CSS -->
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="login-header">
+
+        <a href="index.html" class="logo">
+            <span class="logo-icon">🦷</span>
+
+            <span class="logo-text">
+                ابتسامة
+                <small>ADMIN PANEL</small>
+            </span>
+        </a>
+
+        <a href="index.html" class="back-to-site">
+            العودة للموقع
+        </a>
+
+    </header>
+
+
+    <!-- MAIN LOGIN SECTION -->
+    <main class="login-main">
+
+        <div class="login-card">
+
+            <!-- ICON -->
+            <div class="login-icon">
+                🔐
+            </div>
+
+            <!-- TITLE -->
+            <h1>مرحبًا بك في لوحة التحكم</h1>
+
+            <p class="login-description">
+                قم بتسجيل الدخول لإدارة العيادة
+            </p>
+
+
+            <!-- LOGIN FORM -->
+            <form action="admin.html" method="get" class="login-form">
+
+                <div class="form-group">
+
+                    <label for="username">
+                        اسم المستخدم
+                    </label>
+
+                    <input
+                        type="text"
+                        id="username"
+                        name="username"
+                        placeholder="أدخل اسم المستخدم"
+                        autocomplete="username"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="password">
+                        كلمة المرور
+                    </label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="أدخل كلمة المرور"
+                        autocomplete="current-password"
+                        required
+                    >
+
+                </div>
+
+
+                <button type="submit" class="login-button">
+                    تسجيل الدخول
+                </button>
+
+            </form>
+
+
+            <!-- BACK HOME -->
+            <a href="index.html" class="home-link">
+                العودة إلى الصفحة الرئيسية
+            </a>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="login-footer">
+
+        <p>
+            © 2026 عيادة ابتسامة - جميع الحقوق محفوظة
+        </p>
+
+    </footer>
+
+</body>
+</html>

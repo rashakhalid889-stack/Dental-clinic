@@ -15,8 +15,9 @@
 
 <body class="admin-body">
 
-    <!-- LOGIN HEADER -->
+    <!-- HEADER -->
     <header class="admin-header">
+
         <div class="container navbar">
 
             <a href="index.html" class="logo">
@@ -24,45 +25,13 @@
                 <span>ADMIN PANEL</span>
             </a>
 
-            <a href="index.html" class="login-btn">العودة للموقع</a>
-
-        </div>
-    </header>
-
-
-    <!-- LOGIN -->
-    <section class="admin-login">
-
-        <div class="login-card">
-
-            <div class="login-icon">🔐</div>
-
-            <h1>مرحبًا بك في لوحة التحكم</h1>
-            <p>قم بتسجيل الدخول لإدارة العيادة</p>
-
-            <form action="#" method="get">
-
-                <label for="username">اسم المستخدم</label>
-                <input type="text" id="username"
-                    placeholder="أدخل اسم المستخدم" required>
-
-                <label for="password">كلمة المرور</label>
-                <input type="password" id="password"
-                    placeholder="أدخل كلمة المرور" required>
-
-                <button type="submit" class="main-btn">
-                    تسجيل الدخول
-                </button>
-
-            </form>
-
-            <a href="index.html" class="back-link">
-                العودة إلى الصفحة الرئيسية
+            <a href="index.html" class="login-btn">
+                العودة للموقع
             </a>
 
         </div>
 
-    </section>
+    </header>
 
 
     <!-- DASHBOARD -->
@@ -72,11 +41,14 @@
         <aside class="sidebar">
 
             <div class="sidebar-logo">
+
                 <span class="sidebar-icon">🦷</span>
+
                 <div>
                     <h2>ابتسامة</h2>
                     <p>لوحة الإدارة</p>
                 </div>
+
             </div>
 
             <p class="sidebar-title">القائمة الرئيسية</p>
@@ -93,28 +65,35 @@
                     الحجوزات
                 </a>
 
-                <a href="#doctors" class="sidebar-link">
+                <a href="#quick-add" class="sidebar-link">
+                    <span>＋</span>
+                    إضافة بيانات
+                </a>
+
+                <a href="#doctors-table" class="sidebar-link">
                     <span>👨‍⚕️</span>
                     الأطباء
                 </a>
 
-                <a href="#services" class="sidebar-link">
+                <a href="#services-table" class="sidebar-link">
                     <span>🦷</span>
                     الخدمات
-                </a>
-
-                <a href="#patients" class="sidebar-link">
-                    <span>👥</span>
-                    المرضى
                 </a>
 
             </nav>
 
             <div class="sidebar-bottom">
-                <a href="index.html" class="sidebar-link">
+
+                <a href="login.html" class="sidebar-link">
                     <span>↩</span>
+                    تسجيل الخروج
+                </a>
+
+                <a href="index.html" class="sidebar-link">
+                    <span>⌂</span>
                     العودة للموقع
                 </a>
+
             </div>
 
         </aside>
@@ -127,29 +106,36 @@
             <div class="dashboard-topbar">
 
                 <div>
-                    <p class="welcome-text">مرحبًا بك مرة أخرى 👋</p>
                     <h1>لوحة التحكم</h1>
+                    <p class="welcome-text">
+                        مرحبًا بك في لوحة إدارة العيادة
+                    </p>
                 </div>
 
                 <div class="admin-profile">
+
                     <div class="admin-avatar">A</div>
+
                     <div>
                         <h3>Admin</h3>
                         <p>مدير العيادة</p>
                     </div>
+
                 </div>
 
             </div>
 
 
-            <!-- PAGE INTRO -->
+            <!-- INTRO -->
             <div class="dashboard-intro">
+
                 <div>
                     <h2>نظرة عامة</h2>
                     <p>تابع أداء العيادة وإدارة بياناتها من مكان واحد.</p>
                 </div>
 
                 <span class="today-date">ديسمبر 2026</span>
+
             </div>
 
 
@@ -157,54 +143,73 @@
             <div class="dashboard-stats">
 
                 <div class="dashboard-card">
+
                     <div class="stat-top">
                         <span class="stat-icon patients-icon">👥</span>
                         <span class="stat-label">إجمالي المرضى</span>
                     </div>
+
                     <h2>850</h2>
                     <p>مريض مسجل</p>
+
                 </div>
 
+
                 <div class="dashboard-card">
+
                     <div class="stat-top">
                         <span class="stat-icon bookings-icon">📅</span>
                         <span class="stat-label">الحجوزات</span>
                     </div>
+
                     <h2>125</h2>
                     <p>إجمالي الحجوزات</p>
+
                 </div>
 
+
                 <div class="dashboard-card">
+
                     <div class="stat-top">
                         <span class="stat-icon doctors-icon">👨‍⚕️</span>
                         <span class="stat-label">الأطباء</span>
                     </div>
-                    <h2>10</h2>
+
+                    <h2>9</h2>
                     <p>طبيب بالعيادة</p>
+
                 </div>
 
+
                 <div class="dashboard-card">
+
                     <div class="stat-top">
                         <span class="stat-icon services-icon">🦷</span>
                         <span class="stat-label">الخدمات</span>
                     </div>
+
                     <h2>8</h2>
                     <p>خدمات طبية</p>
+
                 </div>
 
             </div>
 
 
             <!-- BOOKINGS -->
-            <div class="dashboard-section" id="bookings">
+            <section class="dashboard-section" id="bookings">
 
                 <div class="section-heading">
+
                     <div>
                         <h2>آخر الحجوزات</h2>
                         <p>متابعة أحدث طلبات الحجز</p>
                     </div>
 
-                    <a href="#bookings" class="view-all">عرض الكل ←</a>
+                    <a href="#bookings" class="view-all">
+                        عرض الكل ←
+                    </a>
+
                 </div>
 
                 <div class="table-scroll">
@@ -253,56 +258,505 @@
 
                 </div>
 
-            </div>
+            </section>
 
 
-            <!-- MANAGEMENT -->
-            <div class="management-heading">
-                <h2>إدارة العيادة</h2>
-                <p>الوصول السريع إلى أقسام الإدارة</p>
-            </div>
+            <!-- ADD DOCTORS AND SERVICES -->
+            <section class="quick-add-section" id="quick-add">
 
-            <div class="management-grid">
+                <div class="management-heading">
+                    <h2>إدارة وإضافة البيانات</h2>
+                    <p>إضافة أطباء وخدمات جديدة إلى العيادة</p>
+                </div>
 
-                <a href="doctors.html" class="management-card" id="doctors">
-                    <div class="management-icon">👨‍⚕️</div>
-                    <h3>إدارة الأطباء</h3>
-                    <p>عرض بيانات الأطباء وتخصصاتهم.</p>
-                    <span>عرض الأطباء ←</span>
-                </a>
-
-                <a href="index.html#services" class="management-card" id="services">
-                    <div class="management-icon">🦷</div>
-                    <h3>إدارة الخدمات</h3>
-                    <p>عرض الخدمات الطبية المتاحة بالعيادة.</p>
-                    <span>عرض الخدمات ←</span>
-                </a>
-
-                <a href="#bookings" class="management-card" id="patients">
-                    <div class="management-icon">📅</div>
-                    <h3>إدارة الحجوزات</h3>
-                    <p>متابعة طلبات الحجز ومواعيد المرضى.</p>
-                    <span>عرض الحجوزات ←</span>
-                </a>
-
-            </div>
+                <div class="quick-add-grid">
 
 
-            <!-- NOTE -->
-            <div class="dashboard-note">
-                <span>ℹ️</span>
-                البيانات المعروضة تجريبية، ووظائف الإدارة الفعلية تحتاج إلى ربط بقاعدة بيانات وبرمجة إضافية.
-            </div>
+                    <!-- ADD DOCTOR -->
+                    <div class="quick-add-card doctor-form-card">
+
+                        <div class="quick-add-title">
+
+                            <span class="quick-add-icon">👨‍⚕️</span>
+
+                            <div>
+                                <h3>إضافة طبيب جديد</h3>
+                                <p>أدخل جميع البيانات الخاصة بالطبيب</p>
+                            </div>
+
+                        </div>
+
+                        <form class="quick-add-form doctor-form">
+
+                            <div class="form-group">
+                                <label for="doctor-name">اسم الطبيب *</label>
+                                <input type="text" id="doctor-name"
+                                       placeholder="مثال: د. أحمد محمد" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="doctor-specialty">التخصص *</label>
+                                <input type="text" id="doctor-specialty"
+                                       placeholder="مثال: تقويم الأسنان" required>
+                            </div>
+
+                            <div class="form-group full-width">
+                                <label for="doctor-image">صورة الطبيب *</label>
+                                <input type="file" id="doctor-image"
+                                       accept="image/*" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="doctor-qualification">المؤهل العلمي *</label>
+                                <input type="text" id="doctor-qualification"
+                                       placeholder="مثال: بكالوريوس طب الأسنان" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="doctor-degree">الدرجة العلمية أو اللقب المهني *</label>
+                                <select id="doctor-degree" required>
+                                    <option value="">اختر الدرجة العلمية</option>
+                                    <option>بكالوريوس</option>
+                                    <option>دبلومة</option>
+                                    <option>ماجستير</option>
+                                    <option>دكتوراه</option>
+                                    <option>استشاري</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="doctor-experience">سنوات الخبرة *</label>
+                                <input type="number" id="doctor-experience"
+                                       min="0" placeholder="مثال: 10" required>
+                            </div>
+
+                            <div class="form-group full-width">
+                                <label for="doctor-description">نبذة تعريفية عن الطبيب *</label>
+                                <textarea id="doctor-description" rows="4"
+                                          placeholder="اكتب نبذة عن الطبيب وخبراته ومجالات تخصصه..."
+                                          required></textarea>
+                            </div>
+
+                            <div class="form-group full-width">
+                                <label for="doctor-schedule">مواعيد العمل *</label>
+                                <textarea id="doctor-schedule" rows="2"
+                                          placeholder="مثال: السبت - الأربعاء، من 4 مساءً إلى 10 مساءً"
+                                          required></textarea>
+                            </div>
+
+                            <button type="button" class="quick-add-btn">
+                                + إضافة الطبيب
+                            </button>
+
+                        </form>
+
+                    </div>
+
+
+                    <!-- ADD SERVICE -->
+                    <div class="quick-add-card service-form-card">
+
+                        <div class="quick-add-title">
+
+                            <span class="quick-add-icon">🦷</span>
+
+                            <div>
+                                <h3>إضافة خدمة جديدة</h3>
+                                <p>أدخل جميع تفاصيل الخدمة الطبية</p>
+                            </div>
+
+                        </div>
+
+                        <form class="quick-add-form service-form">
+
+                            <div class="form-group full-width">
+                                <label for="service-name">اسم الخدمة *</label>
+                                <input type="text" id="service-name"
+                                       placeholder="مثال: تبييض الأسنان" required>
+                            </div>
+
+                            <div class="form-group full-width">
+                                <label for="service-image">صورة الخدمة *</label>
+                                <input type="file" id="service-image"
+                                       accept="image/*" required>
+                            </div>
+
+                            <div class="form-group full-width">
+                                <label for="service-description">وصف الخدمة بالتفصيل *</label>
+                                <textarea id="service-description" rows="5"
+                                          placeholder="اكتب تفاصيل الخدمة والإجراءات التي تشملها..."
+                                          required></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="service-duration">مدة الخدمة</label>
+                                <input type="text" id="service-duration"
+                                       placeholder="مثال: 45 دقيقة">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="service-price">سعر الخدمة</label>
+                                <input type="number" id="service-price"
+                                       min="0" placeholder="السعر بالجنيه">
+                            </div>
+
+                            <div class="form-group full-width">
+                                <label for="service-status">حالة الخدمة</label>
+                                <select id="service-status">
+                                    <option value="available">متاحة</option>
+                                    <option value="unavailable">غير متاحة</option>
+                                </select>
+                            </div>
+
+                            <button type="button" class="quick-add-btn">
+                                + إضافة الخدمة
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- DOCTORS TABLE -->
+            <section class="dashboard-section doctors-management"
+                     id="doctors-table">
+
+                <div class="section-heading">
+
+                    <div>
+                        <h2>إدارة الأطباء</h2>
+                        <p>عرض بيانات أطباء العيادة</p>
+                    </div>
+
+                </div>
+
+                <div class="table-scroll">
+
+                    <table class="doctors-table">
+
+                        <thead>
+                            <tr>
+                                <th>الصورة</th>
+                                <th>اسم الطبيب</th>
+                                <th>التخصص</th>
+                                <th>الوصف التعريفي</th>
+                                <th>الخبرة</th>
+                                <th>المؤهل</th>
+                                <th>مواعيد العمل</th>
+                                <th>الإجراءات</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td><img src="images/dr1.jpg" alt="أحمد سمير" class="doctor-avatar"></td>
+                                <td>د. أحمد سمير</td>
+                                <td>زراعة وتجميل الأسنان</td>
+                                <td>استشاري زراعة وتجميل الأسنان وتصميم الابتسامة.</td>
+                                <td>12 سنة</td>
+                                <td>دكتوراه</td>
+                                <td>السبت - الأربعاء<br>4م - 10م</td>
+                                <td class="doctor-actions">
+                                    <button type="button" class="edit-btn">تعديل</button>
+                                    <button type="button" class="delete-btn">حذف</button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td><img src="images/dr2.jpg" alt="منى خالد" class="doctor-avatar"></td>
+                                <td>د. منى خالد</td>
+                                <td>تقويم الأسنان</td>
+                                <td>أخصائية تقويم الأسنان وعلاج مشاكل الفكين.</td>
+                                <td>9 سنوات</td>
+                                <td>ماجستير</td>
+                                <td>الأحد - الخميس<br>3م - 9م</td>
+                                <td class="doctor-actions">
+                                    <button type="button" class="edit-btn">تعديل</button>
+                                    <button type="button" class="delete-btn">حذف</button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td><img src="images/dr3 (2).jpg" alt="يوسف عادل" class="doctor-avatar"></td>
+                                <td>د. يوسف عادل</td>
+                                <td>علاج الجذور</td>
+                                <td>أخصائي علاج جذور الأسنان والحفاظ على الأسنان الطبيعية.</td>
+                                <td>8 سنوات</td>
+                                <td>ماجستير</td>
+                                <td>السبت - الثلاثاء<br>5م - 10م</td>
+                                <td class="doctor-actions">
+                                    <button type="button" class="edit-btn">تعديل</button>
+                                    <button type="button" class="delete-btn">حذف</button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td><img src="images/download (10).jpg" alt="مريم حسن" class="doctor-avatar"></td>
+                                <td>د. مريم حسن</td>
+                                <td>أسنان الأطفال</td>
+                                <td>أخصائية طب أسنان الأطفال والرعاية الوقائية.</td>
+                                <td>7 سنوات</td>
+                                <td>ماجستير</td>
+                                <td>الأحد - الأربعاء<br>2م - 8م</td>
+                                <td class="doctor-actions">
+                                    <button type="button" class="edit-btn">تعديل</button>
+                                    <button type="button" class="delete-btn">حذف</button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td><img src="images/Choose Reyada – Your Partner in Health and the Best Medical Centre in Qatar (1).jpg" alt="عمر خالد" class="doctor-avatar"></td>
+                                <td>د. عمر خالد</td>
+                                <td>جراحة الفم والأسنان</td>
+                                <td>استشاري جراحة الفم وخلع الأسنان وزراعة الأسنان.</td>
+                                <td>10 سنوات</td>
+                                <td>دكتوراه</td>
+                                <td>الاثنين - الجمعة<br>4م - 10م</td>
+                                <td class="doctor-actions">
+                                    <button type="button" class="edit-btn">تعديل</button>
+                                    <button type="button" class="delete-btn">حذف</button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td><img src="images/download (8).jpg" alt="نور أحمد" class="doctor-avatar"></td>
+                                <td>د. نور أحمد</td>
+                                <td>طب الأسنان العام</td>
+                                <td>أخصائية الفحص الدوري وعلاج مشاكل الأسنان واللثة.</td>
+                                <td>6 سنوات</td>
+                                <td>ماجستير</td>
+                                <td>السبت - الأربعاء<br>3م - 9م</td>
+                                <td class="doctor-actions">
+                                    <button type="button" class="edit-btn">تعديل</button>
+                                    <button type="button" class="delete-btn">حذف</button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td><img src="images/download (13).jpg" alt="كريم محمود" class="doctor-avatar"></td>
+                                <td>د. كريم محمود</td>
+                                <td>الحشوات التجميلية</td>
+                                <td>أخصائي الحشوات التجميلية وترميم الأسنان.</td>
+                                <td>5 سنوات</td>
+                                <td>ماجستير</td>
+                                <td>الأحد - الخميس<br>5م - 10م</td>
+                                <td class="doctor-actions">
+                                    <button type="button" class="edit-btn">تعديل</button>
+                                    <button type="button" class="delete-btn">حذف</button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td><img src="images/download (9).jpg" alt="سارة علي" class="doctor-avatar"></td>
+                                <td>د. سارة علي</td>
+                                <td>تجميل وتبييض الأسنان</td>
+                                <td>أخصائية تجميل الأسنان وتبييض وتحسين الابتسامة.</td>
+                                <td>7 سنوات</td>
+                                <td>ماجستير</td>
+                                <td>السبت - الثلاثاء<br>3م - 9م</td>
+                                <td class="doctor-actions">
+                                    <button type="button" class="edit-btn">تعديل</button>
+                                    <button type="button" class="delete-btn">حذف</button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td><img src="images/download (12).jpg" alt="محمد عادل" class="doctor-avatar"></td>
+                                <td>د. محمد عادل</td>
+                                <td>أمراض اللثة</td>
+                                <td>أخصائي علاج أمراض اللثة والعناية بصحة الفم.</td>
+                                <td>8 سنوات</td>
+                                <td>ماجستير</td>
+                                <td>الاثنين - الجمعة<br>4م - 9م</td>
+                                <td class="doctor-actions">
+                                    <button type="button" class="edit-btn">تعديل</button>
+                                    <button type="button" class="delete-btn">حذف</button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td><img src="images/The Modern Doctor I A Portrait of Grace & Intelligence (1).jpg" alt="هبة محمود" class="doctor-avatar"></td>
+                                <td>د. هبة محمود</td>
+                                <td>تركيبات الأسنان</td>
+                                <td>أخصائية تركيبات الأسنان الثابتة والمتحركة.</td>
+                                <td>6 سنوات</td>
+                                <td>ماجستير</td>
+                                <td>الأحد - الخميس<br>4م - 10م</td>
+                                <td class="doctor-actions">
+                                    <button type="button" class="edit-btn">تعديل</button>
+                                    <button type="button" class="delete-btn">حذف</button>
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+
+            <!-- SERVICES TABLE -->
+            <section class="dashboard-section services-management"
+                     id="services-table">
+
+                <div class="section-heading">
+
+                    <div>
+                        <h2>إدارة الخدمات</h2>
+                        <p>إدارة الخدمات الطبية وأسعارها وتفاصيلها</p>
+                    </div>
+
+                </div>
+
+                <div class="table-scroll">
+
+                    <table class="services-table">
+
+                        <thead>
+                            <tr>
+                                <th>الصورة</th>
+                                <th>اسم الخدمة</th>
+                                <th>الوصف</th>
+                                <th>المدة</th>
+                                <th>السعر</th>
+                                <th>الحالة</th>
+                                <th>الإجراءات</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td><img src="images/cleaning.jpg" alt="تنظيف الأسنان" class="service-avatar"></td>
+                                <td>تنظيف الأسنان</td>
+                                <td>إزالة الجير والترسبات وتنظيف الأسنان.</td>
+                                <td>30 دقيقة</td>
+                                <td>حسب التسعير</td>
+                                <td><span class="status confirmed">متاحة</span></td>
+                                <td class="doctor-actions">
+                                    <button type="button" class="edit-btn">تعديل</button>
+                                    <button type="button" class="delete-btn">حذف</button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td><img src="images/whitening.jpg" alt="تبييض الأسنان" class="service-avatar"></td>
+                                <td>تبييض الأسنان</td>
+                                <td>تحسين لون الأسنان واستعادة إشراقة الابتسامة.</td>
+                                <td>60 دقيقة</td>
+                                <td>حسب التسعير</td>
+                                <td><span class="status confirmed">متاحة</span></td>
+                                <td class="doctor-actions">
+                                    <button type="button" class="edit-btn">تعديل</button>
+                                    <button type="button" class="delete-btn">حذف</button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td><img src="images/Download Perfect white smile Image - Teeth, Smile, Dental _ StockCake.jpg" alt="تقويم الأسنان" class="service-avatar"></td>
+                                <td>تقويم الأسنان</td>
+                                <td>تحسين ترتيب الأسنان وتصحيح الإطباق.</td>
+                                <td>حسب الحالة</td>
+                                <td>حسب التسعير</td>
+                                <td><span class="status confirmed">متاحة</span></td>
+                                <td class="doctor-actions">
+                                    <button type="button" class="edit-btn">تعديل</button>
+                                    <button type="button" class="delete-btn">حذف</button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td><img src="images/filling.jpg" alt="الحشوات التجميلية" class="service-avatar"></td>
+                                <td>الحشوات التجميلية</td>
+                                <td>ترميم الأسنان باستخدام حشوات بلون الأسنان الطبيعي.</td>
+                                <td>45 دقيقة</td>
+                                <td>حسب التسعير</td>
+                                <td><span class="status confirmed">متاحة</span></td>
+                                <td class="doctor-actions">
+                                    <button type="button" class="edit-btn">تعديل</button>
+                                    <button type="button" class="delete-btn">حذف</button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td><img src="images/Стоматологічні клініки Люмі-Дент💙.jpg" alt="زراعة الأسنان" class="service-avatar"></td>
+                                <td>زراعة الأسنان</td>
+                                <td>تعويض الأسنان المفقودة باستخدام الزرعات.</td>
+                                <td>حسب الحالة</td>
+                                <td>حسب التسعير</td>
+                                <td><span class="status confirmed">متاحة</span></td>
+                                <td class="doctor-actions">
+                                    <button type="button" class="edit-btn">تعديل</button>
+                                    <button type="button" class="delete-btn">حذف</button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td><img src="images/root-canal.jpg" alt="علاج الجذور" class="service-avatar"></td>
+                                <td>علاج الجذور</td>
+                                <td>علاج التهابات العصب والحفاظ على الأسنان.</td>
+                                <td>حسب الحالة</td>
+                                <td>حسب التسعير</td>
+                                <td><span class="status confirmed">متاحة</span></td>
+                                <td class="doctor-actions">
+                                    <button type="button" class="edit-btn">تعديل</button>
+                                    <button type="button" class="delete-btn">حذف</button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td><img src="images/kids.jpg" alt="أسنان الأطفال" class="service-avatar"></td>
+                                <td>علاج أسنان الأطفال</td>
+                                <td>الفحص والعلاج والرعاية الوقائية للأطفال.</td>
+                                <td>30 دقيقة</td>
+                                <td>حسب التسعير</td>
+                                <td><span class="status confirmed">متاحة</span></td>
+                                <td class="doctor-actions">
+                                    <button type="button" class="edit-btn">تعديل</button>
+                                    <button type="button" class="delete-btn">حذف</button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td><img src="images/emergency.jpg" alt="تركيبات الأسنان" class="service-avatar"></td>
+                                <td>تركيبات الأسنان</td>
+                                <td>تركيبات ثابتة ومتحركة لتعويض الأسنان.</td>
+                                <td>حسب الحالة</td>
+                                <td>حسب التسعير</td>
+                                <td><span class="status confirmed">متاحة</span></td>
+                                <td class="doctor-actions">
+                                    <button type="button" class="edit-btn">تعديل</button>
+                                    <button type="button" class="delete-btn">حذف</button>
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
 
         </main>
 
     </section>
 
 
+    <!-- FOOTER -->
     <footer>
+
         <div class="copyright">
             © 2026 عيادة ابتسامة - جميع الحقوق محفوظة
         </div>
+
     </footer>
 
 </body>

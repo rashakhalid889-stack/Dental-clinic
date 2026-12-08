@@ -1,95 +1,68 @@
-/* GENERAL */
+/* =================================
+   GENERAL
+================================= */
+
+* {
+    box-sizing: border-box;
+}
 
 .admin-body {
+    margin: 0;
     background: #F4F8F8;
     color: #0D3A41;
+    font-family: 'Tajawal', sans-serif;
 }
 
 
-/* HEADER */
+/* =================================
+   HEADER
+================================= */
 
 .admin-header {
-    background: white;
+    background: #FFFFFF;
     border-bottom: 1px solid #E5EEEE;
 }
 
-
-/* LOGIN */
-
-.admin-login {
-    min-height: 600px;
+.admin-header .navbar {
+    min-height: 85px;
     display: flex;
-    justify-content: center;
     align-items: center;
-    padding: 50px 20px;
-    background: #EAF5F4;
+    justify-content: space-between;
+    gap: 20px;
 }
 
-.login-card {
-    width: 100%;
-    max-width: 430px;
-    background: white;
-    padding: 35px;
-    border-radius: 18px;
-    box-shadow: 0 10px 40px rgba(0,0,0,0.07);
+.admin-header .logo {
+    color: #0D3A41;
+    font-size: 25px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.admin-header .logo span {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 3px;
     text-align: center;
 }
 
-.login-icon {
-    width: 75px;
-    height: 75px;
-    margin: auto;
-    background: #EAF5F4;
-    border-radius: 50%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-size: 35px;
+.admin-header .login-btn {
+    background: #0D3A41;
+    color: #FFFFFF;
+    padding: 13px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
 }
 
-.login-card h1 {
-    font-size: 24px;
-    margin: 18px 0 5px;
-}
-
-.login-card > p {
-    color: #71858A;
-    margin-bottom: 25px;
-}
-
-.login-card form {
-    display: flex;
-    flex-direction: column;
-    text-align: right;
-    gap: 12px;
-}
-
-.login-card label {
-    font-weight: 600;
-}
-
-.login-card input {
-    padding: 13px;
-    border: 1px solid #DCE9E8;
-    border-radius: 8px;
-    font-family: inherit;
-    font-size: 15px;
-}
-
-.login-card button {
-    font-family: inherit;
-    margin-top: 12px;
-}
-
-.back-link {
-    display: block;
-    color: #0F766E;
-    margin-top: 20px;
-    font-weight: bold;
+.admin-header .login-btn:hover {
+    background: #0F766E;
 }
 
 
-/* DASHBOARD LAYOUT */
+/* =================================
+   DASHBOARD LAYOUT
+================================= */
 
 .admin-dashboard {
     display: flex;
@@ -99,13 +72,15 @@
 }
 
 
-/* SIDEBAR */
+/* =================================
+   SIDEBAR
+================================= */
 
 .sidebar {
     width: 245px;
     min-width: 245px;
     background: #0D3A41;
-    color: white;
+    color: #FFFFFF;
     padding: 30px 18px;
     display: flex;
     flex-direction: column;
@@ -133,12 +108,14 @@
 
 .sidebar-logo h2 {
     font-size: 22px;
-    color: white;
+    color: #FFFFFF;
+    margin: 0;
 }
 
 .sidebar-logo p {
     color: #B6D1CE;
     font-size: 12px;
+    margin: 4px 0 0;
 }
 
 .sidebar-title {
@@ -161,6 +138,7 @@
     border-radius: 9px;
     color: #D6E7E5;
     font-size: 14px;
+    text-decoration: none;
     transition: 0.3s;
 }
 
@@ -171,7 +149,7 @@
 .sidebar-link:hover,
 .sidebar-link.active {
     background: #0F766E;
-    color: white;
+    color: #FFFFFF;
 }
 
 .sidebar-bottom {
@@ -181,7 +159,9 @@
 }
 
 
-/* MAIN CONTENT */
+/* =================================
+   MAIN CONTENT
+================================= */
 
 .dashboard-content {
     flex: 1;
@@ -191,7 +171,9 @@
 }
 
 
-/* TOP BAR */
+/* =================================
+   TOP BAR
+================================= */
 
 .dashboard-topbar {
     display: flex;
@@ -204,6 +186,7 @@
 .welcome-text {
     color: #71858A;
     font-size: 14px;
+    margin-top: 5px;
 }
 
 .dashboard-topbar h1 {
@@ -216,7 +199,7 @@
     display: flex;
     align-items: center;
     gap: 12px;
-    background: white;
+    background: #FFFFFF;
     padding: 10px 15px;
     border-radius: 12px;
     border: 1px solid #E1ECEB;
@@ -237,15 +220,19 @@
 
 .admin-profile h3 {
     font-size: 14px;
+    margin: 0;
 }
 
 .admin-profile p {
     font-size: 12px;
     color: #71858A;
+    margin: 4px 0 0;
 }
 
 
-/* INTRO */
+/* =================================
+   INTRO
+================================= */
 
 .dashboard-intro {
     display: flex;
@@ -259,6 +246,7 @@
 .management-heading h2 {
     font-size: 22px;
     color: #0D3A41;
+    margin: 0;
 }
 
 .dashboard-intro p,
@@ -269,7 +257,7 @@
 }
 
 .today-date {
-    background: white;
+    background: #FFFFFF;
     padding: 10px 16px;
     border: 1px solid #E1ECEB;
     border-radius: 8px;
@@ -278,7 +266,9 @@
 }
 
 
-/* STATISTICS */
+/* =================================
+   STATISTICS
+================================= */
 
 .dashboard-stats {
     display: grid;
@@ -288,7 +278,7 @@
 }
 
 .dashboard-card {
-    background: white;
+    background: #FFFFFF;
     padding: 22px;
     border-radius: 14px;
     border: 1px solid #E1ECEB;
@@ -351,14 +341,17 @@
 }
 
 
-/* BOOKINGS TABLE */
+/* =================================
+   DASHBOARD SECTIONS
+================================= */
 
 .dashboard-section {
-    background: white;
+    background: #FFFFFF;
     padding: 25px;
     border-radius: 14px;
     border: 1px solid #E1ECEB;
     margin-bottom: 35px;
+    scroll-margin-top: 25px;
 }
 
 .section-heading {
@@ -371,6 +364,7 @@
 
 .section-heading h2 {
     font-size: 20px;
+    margin: 0;
 }
 
 .section-heading p {
@@ -383,7 +377,13 @@
     color: #0F766E;
     font-size: 13px;
     font-weight: bold;
+    text-decoration: none;
 }
+
+
+/* =================================
+   TABLES GENERAL
+================================= */
 
 .table-scroll {
     overflow-x: auto;
@@ -417,6 +417,11 @@ tbody tr:hover {
     background: #FAFCFC;
 }
 
+
+/* =================================
+   BOOKING STATUS
+================================= */
+
 .status {
     display: inline-block;
     padding: 6px 12px;
@@ -436,90 +441,307 @@ tbody tr:hover {
 }
 
 
-/* MANAGEMENT */
+/* =================================
+   MANAGEMENT HEADING
+================================= */
 
 .management-heading {
     margin-bottom: 20px;
 }
 
-.management-grid {
+
+/* =================================
+   QUICK ADD SECTION
+================================= */
+
+.quick-add-section {
+    margin-bottom: 35px;
+    scroll-margin-top: 25px;
+}
+
+.quick-add-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 18px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 20px;
+    align-items: start;
 }
 
-.management-card {
-    background: white;
-    padding: 23px;
+.quick-add-card {
+    background: #FFFFFF;
+    padding: 28px;
     border: 1px solid #E1ECEB;
-    border-radius: 14px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(13,58,65,0.03);
     transition: 0.3s;
+    min-width: 0;
 }
 
-.management-card:hover {
-    transform: translateY(-5px);
-    border-color: #0F766E;
+.quick-add-card:hover {
+    border-color: #B8D9D5;
     box-shadow: 0 8px 20px rgba(13,58,65,0.06);
 }
 
-.management-icon {
+.quick-add-title {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 22px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #EDF2F2;
+}
+
+.quick-add-icon {
     width: 48px;
     height: 48px;
+    flex-shrink: 0;
     background: #EAF5F4;
     border-radius: 12px;
     display: flex;
-    justify-content: center;
     align-items: center;
+    justify-content: center;
     font-size: 23px;
-    margin-bottom: 17px;
 }
 
-.management-card h3 {
+.quick-add-title h3 {
     color: #0D3A41;
     font-size: 17px;
-    margin-bottom: 9px;
+    margin: 0 0 5px;
 }
 
-.management-card p {
+.quick-add-title p {
     color: #71858A;
-    font-size: 13px;
-    line-height: 1.8;
-    margin-bottom: 18px;
-}
-
-.management-card span {
-    color: #0F766E;
-    font-size: 13px;
-    font-weight: bold;
-}
-
-
-/* NOTE */
-
-.dashboard-note {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    background: #FFF8E9;
-    color: #88621E;
-    padding: 15px;
-    border-radius: 10px;
-    margin-top: 25px;
     font-size: 12px;
-    line-height: 1.8;
+    margin: 0;
 }
 
 
-/* RESPONSIVE */
+/* =================================
+   FORMS
+================================= */
+
+.quick-add-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.quick-add-form .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    min-width: 0;
+}
+
+.quick-add-form .form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.quick-add-form label {
+    color: #0D3A41;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.quick-add-form input,
+.quick-add-form select,
+.quick-add-form textarea {
+    width: 100%;
+    min-width: 0;
+    padding: 13px 14px;
+    background: #FAFCFC;
+    border: 1px solid #DCE9E8;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 13px;
+    color: #0D3A41;
+    outline: none;
+    transition: 0.3s;
+}
+
+.quick-add-form input,
+.quick-add-form select {
+    min-height: 46px;
+}
+
+.quick-add-form textarea {
+    min-height: 105px;
+    resize: vertical;
+    line-height: 1.8;
+}
+
+.quick-add-form input::placeholder,
+.quick-add-form textarea::placeholder {
+    color: #A3B2B4;
+}
+
+.quick-add-form input:focus,
+.quick-add-form select:focus,
+.quick-add-form textarea:focus {
+    border-color: #0F766E;
+    background: #FFFFFF;
+    box-shadow: 0 0 0 3px rgba(15,118,110,0.08);
+}
+
+.quick-add-form input[type="file"] {
+    padding: 10px;
+    background: #FFFFFF;
+    font-size: 12px;
+}
+
+
+/* =================================
+   ADD BUTTON
+================================= */
+
+.quick-add-form .quick-add-btn {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-height: 48px;
+    margin-top: 5px;
+    background: #0D3A41;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.quick-add-form .quick-add-btn:hover {
+    background: #0F766E;
+}
+
+
+/* =================================
+   DOCTORS AND SERVICES MANAGEMENT
+================================= */
+
+.doctors-management,
+.services-management {
+    scroll-margin-top: 25px;
+}
+
+.services-management {
+    margin-top: 30px;
+}
+
+.doctors-management .section-heading,
+.services-management .section-heading {
+    margin-bottom: 25px;
+}
+
+.doctors-table {
+    min-width: 1200px;
+}
+
+.services-table {
+    min-width: 1050px;
+}
+
+.doctors-table th,
+.services-table th {
+    background: #EAF5F4;
+    color: #0D3A41;
+    padding: 17px 12px;
+    white-space: nowrap;
+}
+
+.doctors-table td,
+.services-table td {
+    padding: 15px 12px;
+    vertical-align: middle;
+    line-height: 1.8;
+}
+
+.doctor-avatar,
+.service-avatar {
+    width: 55px;
+    height: 55px;
+    border-radius: 10px;
+    object-fit: cover;
+    border: 2px solid #E1ECEB;
+    display: block;
+}
+
+.doctors-table tbody tr,
+.services-table tbody tr {
+    transition: 0.2s;
+}
+
+.doctors-table tbody tr:hover,
+.services-table tbody tr:hover {
+    background: #F4F8F8;
+}
+
+
+/* =================================
+   EDIT AND DELETE BUTTONS
+================================= */
+
+.doctor-actions {
+    white-space: nowrap;
+}
+
+.doctor-actions button {
+    border: none;
+    padding: 8px 13px;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-left: 5px;
+    transition: 0.3s;
+}
+
+.edit-btn {
+    background: #EAF5F4;
+    color: #0F766E;
+}
+
+.edit-btn:hover {
+    background: #0F766E;
+    color: #FFFFFF;
+}
+
+.delete-btn {
+    background: #FCEEEF;
+    color: #C34D58;
+}
+
+.delete-btn:hover {
+    background: #C34D58;
+    color: #FFFFFF;
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+.admin-body footer {
+    background: #0D3A41;
+    padding: 25px;
+    text-align: center;
+}
+
+.copyright {
+    color: #D6E7E5;
+    font-size: 13px;
+}
+
+
+/* =================================
+   RESPONSIVE - TABLET
+================================= */
 
 @media (max-width: 1000px) {
 
     .dashboard-stats {
         grid-template-columns: repeat(2, 1fr);
-    }
-
-    .management-grid {
-        grid-template-columns: 1fr 1fr;
     }
 
     .sidebar {
@@ -531,8 +753,15 @@ tbody tr:hover {
         padding: 25px;
     }
 
+    .quick-add-grid {
+        grid-template-columns: 1fr;
+    }
 }
 
+
+/* =================================
+   RESPONSIVE - MOBILE
+================================= */
 
 @media (max-width: 768px) {
 
@@ -571,12 +800,17 @@ tbody tr:hover {
         font-size: 23px;
     }
 
-    .management-grid {
-        grid-template-columns: 1fr;
+    .doctors-management .section-heading,
+    .services-management .section-heading {
+        flex-direction: column;
+        align-items: flex-start;
     }
-
 }
 
+
+/* =================================
+   RESPONSIVE - SMALL MOBILE
+================================= */
 
 @media (max-width: 480px) {
 
@@ -608,6 +842,7 @@ tbody tr:hover {
 
     .dashboard-topbar {
         align-items: flex-start;
+        flex-wrap: wrap;
     }
 
     .admin-profile {
@@ -635,8 +870,15 @@ tbody tr:hover {
         align-items: flex-start;
     }
 
-    .login-card {
-        padding: 25px 18px;
+    .quick-add-card {
+        padding: 18px;
     }
 
+    .quick-add-form {
+        grid-template-columns: 1fr;
+    }
+
+    .quick-add-form .form-group.full-width {
+        grid-column: 1;
+    }
 }
