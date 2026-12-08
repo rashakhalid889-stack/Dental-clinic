@@ -2,6 +2,19 @@
    GENERAL
 ================================= */
 
+:root {
+    --burgundy: #6B0F2D;
+    --wine: #811D3A;
+    --gold: #D4AF37;
+    --beige: #F5E6D3;
+    --dusty-rose: #A14B63;
+    --cream: #FFFBF7;
+    --dark: #3B0A1A;
+    --muted: #8B7772;
+    --border: #E8D8CC;
+    --light-gold: #F8EEDB;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -10,27 +23,22 @@
 
 body {
     font-family: 'Tajawal', sans-serif;
-    background: #F4F8F8;
-    color: #0D3A41;
+    background: var(--cream);
+    color: var(--dark);
     min-height: 100vh;
-
     display: flex;
     flex-direction: column;
 }
 
 
-/* =================================
-   HEADER
-================================= */
+/* HEADER */
 
 .login-header {
     width: 100%;
     min-height: 90px;
     padding: 15px 7%;
-
     background: #FFFFFF;
-    border-bottom: 1px solid #E1ECEB;
-
+    border-bottom: 1px solid var(--border);
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -40,13 +48,13 @@ body {
     display: flex;
     align-items: center;
     gap: 10px;
-
     text-decoration: none;
-    color: #0D3A41;
+    color: var(--burgundy);
 }
 
 .logo-icon {
     font-size: 32px;
+    color: var(--gold);
 }
 
 .logo-text {
@@ -61,106 +69,84 @@ body {
     letter-spacing: 3px;
     text-align: center;
     font-weight: 600;
+    color: var(--gold);
 }
 
 .back-to-site {
-    background: #0D3A41;
+    background: var(--burgundy);
     color: #FFFFFF;
-
     text-decoration: none;
     padding: 13px 25px;
     border-radius: 10px;
-
     font-size: 15px;
     font-weight: 700;
-
     transition: 0.3s;
 }
 
 .back-to-site:hover {
-    background: #0F766E;
+    background: var(--gold);
+    color: var(--dark);
 }
 
 
-/* =================================
-   LOGIN MAIN
-================================= */
+/* LOGIN MAIN */
 
 .login-main {
     flex: 1;
-
     display: flex;
     justify-content: center;
     align-items: center;
-
     padding: 55px 20px;
 }
 
 
-/* =================================
-   LOGIN CARD
-================================= */
+/* LOGIN CARD */
 
 .login-card {
     width: 100%;
     max-width: 450px;
-
     background: #FFFFFF;
     padding: 40px;
-
-    border: 1px solid #E1ECEB;
+    border: 1px solid var(--border);
     border-radius: 20px;
-
-    box-shadow: 0 10px 35px rgba(13, 58, 65, 0.08);
-
+    box-shadow: 0 10px 35px rgba(59,10,26,0.08);
     text-align: center;
 }
 
 
-/* =================================
-   LOGIN ICON
-================================= */
+/* LOGIN ICON */
 
 .login-icon {
     width: 75px;
     height: 75px;
-
     margin: 0 auto 22px;
-
-    background: #E6F4F2;
+    background: var(--beige);
+    color: var(--burgundy);
     border-radius: 50%;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
     font-size: 32px;
 }
 
 
-/* =================================
-   TITLE
-================================= */
+/* TITLE */
 
 .login-card h1 {
     font-size: 26px;
     font-weight: 800;
-    color: #0D3A41;
-
+    color: var(--burgundy);
     margin-bottom: 12px;
 }
 
 .login-description {
     font-size: 15px;
-    color: #71858A;
-
+    color: var(--muted);
     margin-bottom: 30px;
 }
 
 
-/* =================================
-   FORM
-================================= */
+/* FORM */
 
 .login-form {
     width: 100%;
@@ -174,108 +160,85 @@ body {
 
 .form-group label {
     display: block;
-
     margin-bottom: 9px;
-
     font-size: 15px;
     font-weight: 700;
-    color: #0D3A41;
+    color: var(--dark);
 }
 
 .form-group input {
     display: block;
     width: 100%;
     height: 49px;
-
     padding: 0 15px;
-
-    background: #FAFCFC;
-    border: 1px solid #DCE9E8;
+    background: var(--cream);
+    border: 1px solid var(--border);
     border-radius: 9px;
-
     outline: none;
-
     font-family: 'Tajawal', sans-serif;
     font-size: 15px;
-    color: #0D3A41;
-
+    color: var(--dark);
     transition: 0.3s;
 }
 
 .form-group input::placeholder {
-    color: #A3B2B4;
+    color: #B6A7A0;
 }
 
 .form-group input:focus {
-    border-color: #0F766E;
-    box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.1);
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px rgba(212,175,55,0.12);
 }
 
 
-/* =================================
-   LOGIN BUTTON
-================================= */
+/* LOGIN BUTTON */
 
 .login-button {
     display: block;
     width: 100%;
     height: 52px;
-
     margin-top: 10px;
-
-    background: #0D3A41;
+    background: var(--burgundy);
     color: #FFFFFF;
-
     border: none;
     border-radius: 10px;
-
     font-family: 'Tajawal', sans-serif;
     font-size: 16px;
     font-weight: 700;
-
     cursor: pointer;
     transition: 0.3s;
 }
 
 .login-button:hover {
-    background: #0F766E;
+    background: var(--gold);
+    color: var(--dark);
     transform: translateY(-2px);
 }
 
 
-/* =================================
-   HOME LINK
-================================= */
+/* HOME LINK */
 
 .home-link {
     display: inline-block;
-
     margin-top: 23px;
-
-    color: #71858A;
+    color: var(--muted);
     font-size: 14px;
-
     text-decoration: none;
     transition: 0.3s;
 }
 
 .home-link:hover {
-    color: #0F766E;
+    color: var(--burgundy);
 }
 
 
-/* =================================
-   FOOTER
-================================= */
+/* FOOTER */
 
 .login-footer {
     width: 100%;
-
-    background: #0D3A41;
-    color: #E6F4F2;
-
+    background: var(--dark);
+    color: var(--beige);
     padding: 23px 15px;
-
     text-align: center;
 }
 
@@ -284,12 +247,9 @@ body {
 }
 
 
-/* =================================
-   RESPONSIVE
-================================= */
+/* RESPONSIVE */
 
 @media (max-width: 600px) {
-
     .login-header {
         padding: 15px 5%;
         min-height: 75px;
@@ -319,5 +279,4 @@ body {
     .login-footer p {
         font-size: 12px;
     }
-
 }

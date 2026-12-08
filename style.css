@@ -1,4 +1,19 @@
-/* GENERAL */
+/* =================================
+   GENERAL
+================================= */
+
+:root {
+    --burgundy: #6B0F2D;
+    --wine: #811D3A;
+    --gold: #D4AF37;
+    --beige: #f1ebe4;
+    --dusty-rose: #A14B63;
+    --cream: #FFFBF7;
+    --dark: #3B0A1A;
+    --muted: #8B7772;
+    --border: #E8D8CC;
+    --light-gold: #F8EEDB;
+}
 
 * {
     margin: 0;
@@ -12,8 +27,8 @@ html {
 
 body {
     font-family: 'Tajawal', sans-serif;
-    background: #F7FAFA;
-    color: #183B40;
+    background: var(--cream);
+    color: var(--dark);
     line-height: 1.8;
 }
 
@@ -42,11 +57,11 @@ section {
 
 .main-btn {
     display: inline-block;
-    background: #0F766E;
+    background: var(--burgundy);
     color: white;
     padding: 12px 25px;
     border-radius: 8px;
-    border: 2px solid #0F766E;
+    border: 2px solid var(--burgundy);
     font-family: inherit;
     font-size: 16px;
     font-weight: bold;
@@ -55,8 +70,9 @@ section {
 }
 
 .main-btn:hover {
-    background: #0D3A41;
-    border-color: #0D3A41;
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--dark);
 }
 
 .outline-btn {
@@ -70,19 +86,20 @@ section {
 }
 
 .outline-btn:hover {
-    background: white;
-    color: #0D3A41;
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--dark);
 }
 
 
 /* HEADER */
 
 header {
-    background: white;
+    background: var(--cream);
     position: sticky;
     top: 0;
     z-index: 100;
-    box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+    box-shadow: 0 3px 15px rgba(228, 174, 192, 0.07);
 }
 
 .navbar {
@@ -94,7 +111,7 @@ header {
 }
 
 .logo {
-    color: #0F766E;
+    color: var(--burgundy);
     font-size: 23px;
     font-weight: 800;
     line-height: 1.2;
@@ -103,7 +120,7 @@ header {
 .logo span {
     display: block;
     font-size: 10px;
-    color: #71858A;
+    color: var(--muted);
     letter-spacing: 2px;
     direction: ltr;
     text-align: center;
@@ -121,7 +138,7 @@ nav a {
 }
 
 nav a:hover {
-    color: #0F766E;
+    color: var(--gold);
 }
 
 .nav-buttons {
@@ -131,8 +148,8 @@ nav a:hover {
 }
 
 .login-btn {
-    border: 1px solid #0F766E;
-    color: #0F766E;
+    border: 1px solid var(--burgundy);
+    color: var(--burgundy);
     padding: 9px 17px;
     border-radius: 7px;
     font-weight: bold;
@@ -141,7 +158,7 @@ nav a:hover {
 }
 
 .login-btn:hover {
-    background: #EAF5F4;
+    background: var(--beige);
 }
 
 
@@ -169,9 +186,9 @@ nav a:hover {
 
     background: linear-gradient(
         90deg,
-        rgba(8,40,45,0.94),
-        rgba(8,40,45,0.65),
-        rgba(8,40,45,0.35)
+        rgba(55, 35, 38, 0.75),
+        rgba(55, 35, 38, 0.75),
+        rgba(55, 35, 38, 0.75)
     );
 }
 
@@ -189,7 +206,7 @@ nav a:hover {
 }
 
 .small-title {
-    color: #D9B978;
+    color: var(--gold);
     font-size: 13px;
     letter-spacing: 2px;
     font-weight: bold;
@@ -203,11 +220,11 @@ nav a:hover {
 
 .hero h1 span {
     display: block;
-    color: #6DCDC2;
+    color: var(--gold);
 }
 
 .hero-text > p {
-    color: #E0ECEB;
+    color: var(--beige);
     max-width: 560px;
     margin-bottom: 25px;
     font-size: 17px;
@@ -226,18 +243,18 @@ nav a:hover {
 }
 
 .hero-stats h3 {
-    color: #75D6C9;
+    color: var(--gold);
     font-size: 27px;
 }
 
 .hero-stats p {
-    color: #E0ECEB;
+    color: var(--beige);
     font-size: 14px;
 }
 
 .hero-card {
-    background: rgba(255,255,255,0.94);
-    color: #183B40;
+    background: rgba(255,251,247,0.96);
+    color: var(--dark);
     padding: 30px;
     border-radius: 18px;
     text-align: center;
@@ -254,13 +271,13 @@ nav a:hover {
 }
 
 .hero-card p {
-    color: #71858A;
+    color: var(--muted);
     font-size: 15px;
 }
 
 .hero-card a {
     display: inline-block;
-    color: #0F766E;
+    color: var(--burgundy);
     font-weight: bold;
     margin-top: 15px;
 }
@@ -278,7 +295,7 @@ nav a:hover {
 }
 
 .section-label {
-    color: #0F766E;
+    color: var(--dusty-rose);
     font-size: 13px;
     font-weight: 800;
     letter-spacing: 2px;
@@ -288,11 +305,11 @@ nav a:hover {
 .about-text h2 {
     font-size: 34px;
     margin: 8px 0;
-    color: #0D3A41;
+    color: var(--burgundy);
 }
 
 .section-heading p {
-    color: #71858A;
+    color: var(--muted);
 }
 
 
@@ -321,7 +338,7 @@ nav a:hover {
     bottom: 20px;
     left: -15px;
 
-    background: #0F766E;
+    background: var(--burgundy);
     color: white;
     padding: 18px 30px;
     border-radius: 12px;
@@ -333,7 +350,7 @@ nav a:hover {
 }
 
 .about-text > p {
-    color: #71858A;
+    color: var(--muted);
     margin: 18px 0;
 }
 
@@ -343,7 +360,7 @@ nav a:hover {
 
 .about-points p {
     margin-bottom: 9px;
-    color: #0F766E;
+    color: var(--wine);
     font-weight: 600;
 }
 
@@ -351,7 +368,7 @@ nav a:hover {
 /* WHY US */
 
 .why-section {
-    background: #EAF5F4;
+    background: var(--beige);
 }
 
 .features-grid {
@@ -371,7 +388,7 @@ nav a:hover {
 
 .service-card {
     background: white;
-    border: 1px solid #DCE9E8;
+    border: 1px solid var(--border);
     padding: 25px;
     border-radius: 15px;
     transition: 0.3s;
@@ -379,7 +396,7 @@ nav a:hover {
 
 .service-card:hover {
     transform: translateY(-7px);
-    border-color: #0F766E;
+    border-color: var(--gold);
 }
 
 .service-image {
@@ -404,17 +421,18 @@ nav a:hover {
 
 .service-card h3 {
     margin: 15px 0 8px;
+    color: var(--burgundy);
 }
 
 .service-card p {
-    color: #71858A;
+    color: var(--muted);
     font-size: 14px;
     min-height: 75px;
 }
 
 .service-card a {
     display: inline-block;
-    color: #0F766E;
+    color: var(--wine);
     font-weight: bold;
     margin-top: 12px;
 }
@@ -423,7 +441,7 @@ nav a:hover {
 /* DOCTORS */
 
 .doctors-section {
-    background: #EAF5F4;
+    background: var(--beige);
 }
 
 .doctors-grid {
@@ -436,7 +454,7 @@ nav a:hover {
     background: white;
     border-radius: 16px;
     overflow: hidden;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+    box-shadow: 0 5px 20px rgba(59,10,26,0.06);
     transition: 0.3s;
 }
 
@@ -461,7 +479,7 @@ nav a:hover {
 }
 
 .doctor-specialty {
-    color: #0F766E;
+    color: var(--dusty-rose);
     font-size: 13px;
     font-weight: bold;
 }
@@ -469,18 +487,19 @@ nav a:hover {
 .doctor-info h3 {
     font-size: 22px;
     margin: 8px 0;
+    color: var(--burgundy);
 }
 
 .doctor-info p {
-    color: #71858A;
+    color: var(--muted);
     font-size: 14px;
     margin-bottom: 5px;
 }
 
 .doctor-btn {
     display: block;
-    background: #EAF5F4;
-    color: #0F766E;
+    background: var(--beige);
+    color: var(--burgundy);
     text-align: center;
     padding: 10px;
     border-radius: 7px;
@@ -490,7 +509,7 @@ nav a:hover {
 }
 
 .doctor-btn:hover {
-    background: #0F766E;
+    background: var(--burgundy);
     color: white;
 }
 
@@ -498,7 +517,7 @@ nav a:hover {
 /* BOOKING STEPS */
 
 .booking-steps {
-    background: #0D3A41;
+    background: var(--dark);
     color: white;
 }
 
@@ -507,11 +526,11 @@ nav a:hover {
 }
 
 .booking-steps .section-heading p {
-    color: #B8D3D2;
+    color: var(--beige);
 }
 
 .booking-steps .section-label {
-    color: #D9B978;
+    color: var(--gold);
 }
 
 .steps-grid {
@@ -521,8 +540,8 @@ nav a:hover {
 }
 
 .step-card {
-    background: rgba(255,255,255,0.08);
-    border: 1px solid rgba(255,255,255,0.15);
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(212,175,55,0.25);
     padding: 30px;
     border-radius: 14px;
     text-align: center;
@@ -533,8 +552,8 @@ nav a:hover {
     height: 55px;
     margin: auto;
 
-    background: #D9B978;
-    color: #0D3A41;
+    background: var(--gold);
+    color: var(--dark);
 
     display: flex;
     justify-content: center;
@@ -550,7 +569,7 @@ nav a:hover {
 }
 
 .step-card p {
-    color: #C4D8D8;
+    color: var(--beige);
     font-size: 14px;
 }
 
@@ -567,29 +586,29 @@ nav a:hover {
     background: white;
     padding: 28px;
     border-radius: 14px;
-    border: 1px solid #DCE9E8;
+    border: 1px solid var(--border);
 }
 
 .stars {
-    color: #D9B978;
+    color: var(--gold);
     font-size: 23px;
     margin-bottom: 12px;
 }
 
 .review-card p {
-    color: #71858A;
+    color: var(--muted);
     margin-bottom: 18px;
 }
 
 .review-card h3 {
-    color: #0F766E;
+    color: var(--burgundy);
 }
 
 
 /* FOOTER */
 
 footer {
-    background: #0D3A41;
+    background: var(--dark);
     color: white;
     padding-top: 55px;
 }
@@ -602,7 +621,7 @@ footer {
 }
 
 .footer-grid h2 {
-    color: #72C9BE;
+    color: var(--gold);
     margin-bottom: 10px;
 }
 
@@ -613,13 +632,13 @@ footer {
 .footer-grid p,
 .footer-grid a {
     display: block;
-    color: #C0D5D4;
+    color: var(--beige);
     font-size: 14px;
     margin-bottom: 8px;
 }
 
 .footer-grid a:hover {
-    color: white;
+    color: var(--gold);
 }
 
 .copyright {
@@ -627,7 +646,7 @@ footer {
     border-top: 1px solid rgba(255,255,255,0.12);
     padding: 18px;
     font-size: 13px;
-    color: #B5CECC;
+    color: var(--beige);
 }
 
 .admin-link {
@@ -637,7 +656,7 @@ footer {
 }
 
 .admin-link:hover {
-    color: #0F766E;
+    color: var(--gold);
 }
 
 
@@ -649,7 +668,7 @@ footer {
     bottom: 20px;
     z-index: 200;
 
-    background: #1fbe6c;
+    background: #218C62;
     color: white;
     padding: 13px 20px;
     border-radius: 50px;
@@ -660,7 +679,6 @@ footer {
 /* RESPONSIVE */
 
 @media (max-width: 1000px) {
-
     nav {
         gap: 10px;
     }
@@ -673,12 +691,9 @@ footer {
     .features-grid {
         grid-template-columns: repeat(2, 1fr);
     }
-
 }
 
-
 @media (max-width: 768px) {
-
     .navbar {
         height: auto;
         min-height: 75px;
@@ -724,12 +739,9 @@ footer {
     .section {
         padding: 60px 0;
     }
-
 }
 
-
 @media (max-width: 520px) {
-
     .container {
         padding: 0 15px;
     }
@@ -796,5 +808,4 @@ footer {
         left: 12px;
         bottom: 12px;
     }
-
 }

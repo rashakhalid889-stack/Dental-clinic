@@ -2,14 +2,27 @@
    DOCTORS PAGE
 ================================= */
 
+:root {
+    --burgundy: #6B0F2D;
+    --wine: #811D3A;
+    --gold: #D4AF37;
+    --beige: #f1ebe4;
+    --dusty-rose: #A14B63;
+    --cream: #FFFBF7;
+    --dark: #3B0A1A;
+    --muted: #8B7772;
+    --border: #E8D8CC;
+    --light-gold: #F8EEDB;
+}
+
 
 /* PAGE HERO */
 
 .doctors-hero {
     background:
         linear-gradient(
-            rgba(0, 0, 0, 0.65),
-            rgba(15, 118, 110, 0.75)
+            rgba(55, 35, 38, 0.75),
+            rgba(55, 35, 38, 0.75)
         ),
         url("./images/ChatGPT\ Image\ Dec\ 6\,\ 2026\,\ 10_19_59\ AM.jpg");
 
@@ -27,7 +40,7 @@
 }
 
 .doctors-hero .section-label {
-    color: #D9B978;
+    color: var(--gold);
 }
 
 .doctors-hero h1 {
@@ -37,11 +50,11 @@
 }
 
 .doctors-hero h1 span {
-    color: #75D6C9;
+    color: var(--gold);
 }
 
 .doctors-hero p {
-    color: #DCE9E8;
+    color: var(--beige);
     font-size: 17px;
     max-width: 700px;
     margin: auto;
@@ -50,7 +63,7 @@
 .breadcrumb {
     margin-top: 25px;
     font-size: 14px;
-    color: #D9B978;
+    color: var(--gold);
 }
 
 .breadcrumb a {
@@ -65,7 +78,7 @@
 /* INTRODUCTION */
 
 .doctors-intro {
-    background: white;
+    background: var(--cream);
 }
 
 .doctor-stats {
@@ -76,20 +89,20 @@
 }
 
 .stat-box {
-    background: #EAF5F4;
+    background: var(--beige);
     padding: 25px 15px;
     border-radius: 13px;
     text-align: center;
-    border: 1px solid #DCE9E8;
+    border: 1px solid var(--border);
 }
 
 .stat-box h3 {
-    color: #0F766E;
+    color: var(--burgundy);
     font-size: 30px;
 }
 
 .stat-box p {
-    color: #71858A;
+    color: var(--muted);
     font-size: 14px;
 }
 
@@ -97,7 +110,7 @@
 /* DOCTORS SECTION */
 
 .doctors-section {
-    background: #EAF5F4;
+    background: var(--beige);
 }
 
 .doctors-grid {
@@ -114,8 +127,15 @@
     background: white;
     border-radius: 16px;
     overflow: hidden;
-    border: 1px solid #DCE9E8;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+    border: 1px solid var(--border);
+    box-shadow: 0 5px 20px rgba(59,10,26,0.05);
+    transition: 0.3s;
+}
+
+.doctor-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(59,10,26,0.1);
+    border-color: var(--gold);
 }
 
 
@@ -132,6 +152,11 @@
     height: 100%;
     object-fit: cover;
     object-position: top;
+    transition: transform 0.4s;
+}
+
+.doctor-card:hover .doctor-image img {
+    transform: scale(1.05);
 }
 
 
@@ -141,8 +166,8 @@
     position: absolute;
     top: 15px;
     right: 15px;
-    background: #D9B978;
-    color: #0D3A41;
+    background: var(--gold);
+    color: var(--dark);
     padding: 6px 15px;
     border-radius: 20px;
     font-size: 12px;
@@ -158,8 +183,8 @@
 
 .doctor-specialty {
     display: inline-block;
-    color: #0F766E;
-    background: #EAF5F4;
+    color: var(--burgundy);
+    background: var(--beige);
     padding: 5px 12px;
     border-radius: 20px;
     font-size: 12px;
@@ -168,12 +193,12 @@
 
 .doctor-info h3 {
     font-size: 23px;
-    color: #0D3A41;
+    color: var(--burgundy);
     margin: 12px 0 7px;
 }
 
 .doctor-description {
-    color: #71858A;
+    color: var(--muted);
     font-size: 14px;
     min-height: 55px;
     margin-bottom: 15px;
@@ -187,8 +212,8 @@
     grid-template-columns: 1fr 1fr;
     gap: 10px;
     padding: 15px 0;
-    border-top: 1px solid #DCE9E8;
-    border-bottom: 1px solid #DCE9E8;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
 }
 
 .doctor-details div {
@@ -198,12 +223,12 @@
 }
 
 .doctor-details span {
-    color: #71858A;
+    color: var(--muted);
     font-size: 12px;
 }
 
 .doctor-details strong {
-    color: #0F766E;
+    color: var(--burgundy);
     font-size: 14px;
 }
 
@@ -211,20 +236,21 @@
 /* DOCTOR SCHEDULE */
 
 .doctor-schedule {
-    background: #F7FAFA;
+    background: var(--cream);
     padding: 12px;
     border-radius: 9px;
     margin-top: 15px;
+    border: 1px solid var(--border);
 }
 
 .doctor-schedule span {
-    color: #0F766E;
+    color: var(--burgundy);
     font-weight: 800;
     font-size: 13px;
 }
 
 .doctor-schedule p {
-    color: #71858A;
+    color: var(--muted);
     font-size: 13px;
     margin-top: 5px;
 }
@@ -234,18 +260,19 @@
 
 .doctor-btn {
     display: block;
-    background: #EAF5F4;
-    color: #0F766E;
+    background: var(--beige);
+    color: var(--burgundy);
     text-align: center;
     padding: 12px;
     border-radius: 8px;
     margin-top: 17px;
     font-weight: 800;
     text-decoration: none;
+    transition: 0.3s;
 }
 
 .doctor-btn:hover {
-    background: #0F766E;
+    background: var(--burgundy);
     color: white;
 }
 
@@ -253,14 +280,14 @@
 /* CTA */
 
 .doctors-cta {
-    background: #0D3A41;
+    background: var(--dark);
     color: white;
     text-align: center;
     padding: 75px 20px;
 }
 
 .doctors-cta .section-label {
-    color: #D9B978;
+    color: var(--gold);
 }
 
 .doctors-cta h2 {
@@ -269,7 +296,7 @@
 }
 
 .doctors-cta p {
-    color: #C4D8D8;
+    color: var(--beige);
     margin-bottom: 25px;
 }
 
@@ -281,7 +308,7 @@
 /* ACTIVE NAV LINK */
 
 nav a.active {
-    color: #0F766E;
+    color: var(--burgundy);
     font-weight: 800;
 }
 
@@ -295,14 +322,13 @@ nav a.active {
 }
 
 .admin-link:hover {
-    color: #0F766E;
+    color: var(--gold);
 }
 
 
 /* RESPONSIVE */
 
 @media (max-width: 1000px) {
-
     .doctors-grid {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -310,12 +336,9 @@ nav a.active {
     .doctor-stats {
         grid-template-columns: repeat(2, 1fr);
     }
-
 }
 
-
 @media (max-width: 768px) {
-
     .doctors-hero {
         padding: 65px 0;
     }
@@ -352,12 +375,9 @@ nav a.active {
     .doctors-cta h2 {
         font-size: 27px;
     }
-
 }
 
-
 @media (max-width: 520px) {
-
     .doctors-hero h1 {
         font-size: 32px;
     }
@@ -393,5 +413,4 @@ nav a.active {
     .doctors-cta {
         padding: 55px 15px;
     }
-
 }

@@ -1,4 +1,19 @@
-/* GENERAL */
+/* =================================
+   GENERAL
+================================= */
+
+:root {
+    --burgundy: #6B0F2D;
+    --wine: #811D3A;
+    --gold: #D4AF37;
+    --beige: #F5E6D3;
+    --dusty-rose: #A14B63;
+    --cream: #FFFBF7;
+    --dark: #3B0A1A;
+    --muted: #8B7772;
+    --border: #E8D8CC;
+    --light-gold: #F8EEDB;
+}
 
 * {
     margin: 0;
@@ -12,8 +27,8 @@ html {
 
 body {
     font-family: 'Tajawal', sans-serif;
-    background: #f3faf9;
-    color: #0d3a41;
+    background: var(--cream);
+    color: var(--dark);
     direction: rtl;
 }
 
@@ -33,21 +48,20 @@ button, input {
     min-height: 85px;
     padding: 15px 7%;
     background: white;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
-
-    box-shadow: 0 3px 15px rgba(13,58,65,.06);
+    box-shadow: 0 3px 15px rgba(59,10,26,.06);
 }
 
 .logo {
     font-size: 27px;
     font-weight: 800;
+    color: var(--burgundy);
 }
 
 .logo span {
-    color: #0f766e;
+    color: var(--gold);
 }
 
 .nav-links {
@@ -56,17 +70,17 @@ button, input {
 }
 
 .nav-links a {
-    color: #4d6b70;
+    color: var(--muted);
     font-weight: 600;
     transition: .3s;
 }
 
 .nav-links a:hover {
-    color: #0f766e;
+    color: var(--burgundy);
 }
 
 .nav-btn {
-    background: #0d3a41;
+    background: var(--burgundy);
     color: white;
     padding: 12px 25px;
     border-radius: 30px;
@@ -74,7 +88,8 @@ button, input {
 }
 
 .nav-btn:hover {
-    background: #0f766e;
+    background: var(--gold);
+    color: var(--dark);
 }
 
 
@@ -86,7 +101,7 @@ button, input {
 }
 
 .subtitle, .small-title {
-    color: #0f766e;
+    color: var(--dusty-rose);
     font-size: 12px;
     font-weight: 800;
 }
@@ -95,14 +110,15 @@ button, input {
     font-size: 45px;
     margin: 12px 0;
     font-weight: 800;
+    color: var(--burgundy);
 }
 
 .page-header h1 span {
-    color: #0f766e;
+    color: var(--gold);
 }
 
 .page-header p {
-    color: #6a8589;
+    color: var(--muted);
     font-size: 16px;
 }
 
@@ -117,18 +133,18 @@ button, input {
 .steps span {
     font-size: 13px;
     font-weight: 700;
-    color: #a0b2b2;
+    color: #B6A7A0;
 }
 
 .steps .active,
 .steps .completed {
-    color: #0f766e;
+    color: var(--burgundy);
 }
 
 .line {
     width: 45px;
     height: 2px;
-    background: #c6dedb;
+    background: var(--border);
 }
 
 
@@ -151,8 +167,8 @@ button, input {
     background: white;
     border-radius: 22px;
     padding: 35px;
-
-    box-shadow: 0 8px 30px rgba(13,58,65,.07);
+    box-shadow: 0 8px 30px rgba(59,10,26,.07);
+    border: 1px solid var(--border);
 }
 
 
@@ -169,15 +185,17 @@ button, input {
 .summary-card h2 {
     font-size: 25px;
     margin: 8px 0;
+    color: var(--burgundy);
 }
 
 .card-heading p {
-    color: #829598;
+    color: var(--muted);
     font-size: 14px;
 }
 
 .lock-icon {
-    background: #e8f5f2;
+    background: var(--beige);
+    color: var(--burgundy);
     padding: 15px;
     border-radius: 14px;
 }
@@ -188,23 +206,20 @@ button, input {
 .section-title {
     font-size: 17px;
     margin: 30px 0 20px;
-
     display: flex;
     align-items: center;
     gap: 12px;
+    color: var(--burgundy);
 }
 
 .section-title span {
-    background: #e3f3f0;
-    color: #0f766e;
-
+    background: var(--light-gold);
+    color: var(--burgundy);
     width: 30px;
     height: 30px;
-
     display: flex;
     justify-content: center;
     align-items: center;
-
     border-radius: 50%;
     font-size: 13px;
 }
@@ -231,32 +246,33 @@ button, input {
 .input-group label {
     font-size: 13px;
     font-weight: 700;
+    color: var(--dark);
 }
 
 .input-group input {
     width: 100%;
     height: 48px;
     padding: 0 15px;
-
-    border: 1px solid #dce9e7;
+    border: 1px solid var(--border);
     border-radius: 10px;
-
     outline: none;
     font-size: 13px;
+    color: var(--dark);
+    background: var(--cream);
 }
 
 .input-group input:focus {
-    border-color: #0f766e;
-    box-shadow: 0 0 0 3px rgba(15,118,110,.08);
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px rgba(212,175,55,.12);
 }
 
 .input-group input::placeholder {
-    color: #a8b9ba;
+    color: #B6A7A0;
     text-align: right;
 }
 
 .input-group input:disabled {
-    background: #f3f7f6;
+    background: #F7F1EA;
     cursor: not-allowed;
 }
 
@@ -272,24 +288,22 @@ button, input {
 .method {
     min-height: 85px;
     padding: 12px;
-
-    border: 1px solid #dce9e7;
+    border: 1px solid var(--border);
     border-radius: 12px;
-
     display: flex;
     align-items: center;
     gap: 8px;
-
     cursor: pointer;
     transition: .3s;
 }
 
 .method:hover {
-    border-color: #0f766e;
+    border-color: var(--gold);
+    background: var(--cream);
 }
 
 .method input {
-    accent-color: #0f766e;
+    accent-color: var(--burgundy);
 }
 
 .method-icon {
@@ -303,10 +317,11 @@ button, input {
 
 .method strong {
     font-size: 12px;
+    color: var(--burgundy);
 }
 
 .method small {
-    color: #8ba0a2;
+    color: var(--muted);
     font-size: 10px;
     margin-top: 4px;
 }
@@ -314,10 +329,8 @@ button, input {
 .demo-notice {
     padding: 13px;
     margin-bottom: 18px;
-
-    background: #fff8e8;
-    color: #987333;
-
+    background: var(--light-gold);
+    color: #8A6720;
     border-radius: 9px;
     font-size: 12px;
 }
@@ -329,17 +342,13 @@ button, input {
     width: 100%;
     height: 55px;
     margin-top: 30px;
-
-    background: #0d3a41;
+    background: var(--burgundy);
     color: white;
-
     border: none;
     border-radius: 12px;
-
     font-size: 16px;
     font-weight: 800;
     cursor: pointer;
-
     transition: .3s;
 }
 
@@ -348,14 +357,15 @@ button, input {
 }
 
 .pay-btn:hover {
-    background: #0f766e;
+    background: var(--gold);
+    color: var(--dark);
     transform: translateY(-2px);
 }
 
 .secure-text {
     text-align: center;
     margin-top: 15px;
-    color: #8ba0a2;
+    color: var(--muted);
     font-size: 11px;
 }
 
@@ -382,7 +392,7 @@ button, input {
 }
 
 .service-label {
-    color: #0f766e;
+    color: var(--dusty-rose);
     font-size: 10px;
     font-weight: 800;
 }
@@ -390,10 +400,11 @@ button, input {
 .service-info h3 {
     font-size: 20px;
     margin: 8px 0;
+    color: var(--burgundy);
 }
 
 .service-info p {
-    color: #8ba0a2;
+    color: var(--muted);
     font-size: 13px;
 }
 
@@ -401,8 +412,7 @@ button, input {
     display: flex;
     align-items: center;
     gap: 12px;
-
-    background: #f3faf9;
+    background: var(--beige);
     padding: 15px;
     border-radius: 12px;
     margin: 22px 0;
@@ -413,7 +423,6 @@ button, input {
     height: 45px;
     background: white;
     border-radius: 50%;
-
     display: flex;
     justify-content: center;
     align-items: center;
@@ -427,16 +436,17 @@ button, input {
 
 .doctor-info strong {
     font-size: 14px;
+    color: var(--burgundy);
 }
 
 .doctor-info small {
-    color: #8ba0a2;
+    color: var(--muted);
     margin-top: 4px;
 }
 
 .booking-details,
 .price-details {
-    border-bottom: 1px solid #e9f0ef;
+    border-bottom: 1px solid var(--border);
     padding-bottom: 20px;
     margin-bottom: 20px;
 }
@@ -452,7 +462,7 @@ button, input {
 
 .booking-details span,
 .price-details span {
-    color: #829598;
+    color: var(--muted);
 }
 
 .booking-details strong,
@@ -462,7 +472,7 @@ button, input {
 }
 
 .discount {
-    color: #0f766e;
+    color: var(--wine);
 }
 
 .total-price {
@@ -477,16 +487,15 @@ button, input {
 }
 
 .total-price strong {
-    color: #0f766e;
+    color: var(--burgundy);
     font-size: 25px;
 }
 
 .summary-footer {
-    background: #eaf6f3;
+    background: var(--light-gold);
     border-radius: 12px;
     padding: 15px;
     margin-top: 25px;
-
     display: flex;
     align-items: center;
     gap: 12px;
@@ -498,14 +507,14 @@ button, input {
 
 .summary-footer p {
     font-size: 11px;
-    color: #4d7777;
+    color: var(--dark);
 }
 
 
 /* FOOTER */
 
 .footer {
-    background: #0d3a41;
+    background: var(--dark);
     color: white;
     padding: 35px 20px;
     text-align: center;
@@ -514,23 +523,23 @@ button, input {
 .footer-logo {
     font-size: 22px;
     font-weight: 800;
+    color: var(--gold);
 }
 
 .footer p {
-    color: #c0d7d4;
+    color: var(--beige);
     margin: 10px 0 20px;
 }
 
 .footer span {
     font-size: 12px;
-    color: #a8c1be;
+    color: var(--beige);
 }
 
 
 /* RESPONSIVE */
 
 @media (max-width: 950px) {
-
     .payment-container {
         grid-template-columns: 1fr;
         width: 90%;
@@ -539,11 +548,9 @@ button, input {
     .summary-card {
         position: static;
     }
-
 }
 
 @media (max-width: 650px) {
-
     .navbar {
         flex-wrap: wrap;
         gap: 15px;
@@ -585,5 +592,4 @@ button, input {
     .payment-methods {
         grid-template-columns: 1fr;
     }
-
 }
