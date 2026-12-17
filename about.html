@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>عن العيادة | عيادة ابتسامة</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+
+        /* GENERAL */
+:root {
+    --burgundy: #6B0F2D;
+    --wine: #811D3A;
+    --gold: #D4AF37;
+    --beige: #f1ebe4;
+    --dusty-rose: #A14B63;
+    --cream: #FFFBF7;
+    --dark: #3B0A1A;
+    --muted: #8B7772;
+    --border: #E8D8CC;
+    --light-gold: #FCF6ED;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Tajawal', sans-serif;
+    background: var(--cream);
+    color: var(--dark);
+    line-height: 1.8;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+section {
+    scroll-margin-top: 85px;
+}
+
+/* BUTTONS */
+.main-btn, .outline-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.main-btn {
+    background: var(--burgundy);
+    color: white;
+    border: 2px solid var(--burgundy);
+}
+
+.main-btn:hover {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--dark);
+}
+
+.outline-btn {
+    border: 2px solid var(--burgundy);
+    color: var(--burgundy);
+}
+
+.outline-btn:hover {
+    background: var(--burgundy);
+    color: white;
+}
+
+/* HEADER */
+header {
+    background: var(--cream);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px rgba(59,10,26,0.07);
+}
+
+.navbar {
+    height: 78px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    color: var(--burgundy);
+    font-size: 23px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.logo span {
+    display: block;
+    font-size: 10px;
+    color: var(--muted);
+    letter-spacing: 2px;
+    direction: ltr;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* LOGIN HOVER */
+.login-btn {
+    display: inline-block;
+    border: 1px solid var(--burgundy);
+    color: var(--burgundy);
+    padding: 9px 17px;
+    border-radius: 7px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background: var(--burgundy);
+    color: white;
+    border-color: var(--burgundy);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(107,15,45,0.15);
+}
+
+/* HERO */
+.hero {
+    background: var(--light-gold);
+    padding: 70px 0;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.section-label {
+    color: var(--dusty-rose);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.hero-text h1 {
+    color: var(--burgundy);
+    font-size: 43px;
+    line-height: 1.5;
+    margin: 12px 0;
+}
+
+.hero-text h1 span {
+    display: block;
+    color: var(--wine);
+}
+
+.hero-text p {
+    color: var(--muted);
+    font-size: 17px;
+    margin-bottom: 0;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(59,10,26,0.12);
+}
+
+/* SECTIONS */
+.section {
+    padding: 85px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    color: var(--burgundy);
+    font-size: 34px;
+    margin: 8px 0;
+}
+
+.section-heading p {
+    color: var(--muted);
+}
+
+/* ABOUT */
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.about-image {
+    position: relative;
+}
+
+.about-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+.experience-box {
+    position: absolute;
+    bottom: 20px;
+    left: -15px;
+    background: var(--burgundy);
+    color: white;
+    padding: 15px 28px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.experience-box h2 {
+    font-size: 30px;
+}
+
+.about-text > p {
+    color: var(--muted);
+    margin: 15px 0;
+}
+
+.about-points {
+    margin: 20px 0 0;
+}
+
+.about-points p {
+    color: var(--wine);
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+/* FEATURES */
+.features-section {
+    background: var(--beige);
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.feature-card {
+    background: white;
+    padding: 25px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--gold);
+    box-shadow: 0 8px 20px rgba(59,10,26,0.08);
+}
+
+.feature-icon {
+    width: 55px;
+    height: 55px;
+    margin: auto;
+    background: var(--light-gold);
+    color: var(--burgundy);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 27px;
+}
+
+.feature-card h3 {
+    color: var(--burgundy);
+    margin: 15px 0 8px;
+}
+
+.feature-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* FOOTER */
+footer {
+    background: var(--dark);
+    color: white;
+}
+
+.copyright {
+    text-align: center;
+    padding: 18px;
+    font-size: 13px;
+    color: var(--beige);
+}
+
+/* WHATSAPP */
+.whatsapp {
+    position: fixed;
+    left: 20px;
+    bottom: 20px;
+    z-index: 200;
+    background: #218C62;
+    color: white;
+    padding: 13px 20px;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.whatsapp:hover {
+    background: #176B4A;
+    transform: translateY(-3px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 1000px) {
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        height: auto;
+        min-height: 75px;
+        flex-wrap: wrap;
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .hero-grid,
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .hero-text h1 {
+        font-size: 34px;
+    }
+
+    .hero-image img,
+    .about-image img {
+        height: 320px;
+    }
+
+    .section {
+        padding: 60px 0;
+    }
+}
+
+@media (max-width: 520px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .nav-buttons {
+        gap: 7px;
+    }
+
+    .nav-buttons .main-btn,
+    .login-btn {
+        padding: 8px 11px;
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 45px 0;
+    }
+
+    .hero-text h1 {
+        font-size: 30px;
+    }
+
+    .section-heading h2,
+    .about-text h2 {
+        font-size: 27px;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .experience-box {
+        left: 10px;
+    }
+
+    .whatsapp {
+        left: 12px;
+        bottom: 12px;
+    }
+}
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="container navbar">
+
+        <a href="index.html" class="logo">
+            🦷 ابتسامة
+            <span>Dental Clinic</span>
+        </a>
+
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="about.html">عن العيادة</a>
+            <a href="services.html">الخدمات</a>
+            <a href="doctors.html">الأطباء</a>
+            <a href="blog.html">المدونة</a>
+            <a href="faq.html">الأسئلة الشائعة</a>
+            <a href="contact.html">تواصل معنا</a>
+        </nav>
+
+        <div class="nav-buttons">
+            <a href="login.html" class="login-btn">Login</a>
+            <a href="appointment.html" class="main-btn">احجز الآن</a>
+        </div>
+
+    </div>
+</header>
+
+
+<!-- HERO -->
+<section class="hero">
+
+    <div class="container hero-grid">
+
+        <div class="hero-text">
+
+            <span class="section-label">ABOUT OUR CLINIC</span>
+
+            <h1>
+                رعاية طبية متكاملة
+                <span>لابتسامة صحية وجميلة</span>
+            </h1>
+
+            <p>
+                في عيادة د. أحمد نهتم بصحة أسنانك وراحتك،
+                ونقدم خدمات طبية متكاملة باستخدام أحدث الأجهزة
+                والتقنيات، مع الاهتمام بأدق التفاصيل لتوفير
+                تجربة علاجية آمنة ومريحة.
+            </p>
+
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://png.pngtree.com/thumb_back/fw800/background/20221016/pngtree-contemporary-and-unoccupied-dental-clinic-office-with-stateoftheart-equipment-for-tooth-surgery-photo-image_39706812.jpg"
+                alt="داخل عيادة د. أحمد"
+            >
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section class="section">
+
+    <div class="container about-grid">
+
+        <div class="about-image">
+
+            <img
+                src="images/Fresh Breath, Naturally.jpg"
+                alt="تجهيزات عيادة الأسنان"
+            >
+
+            <div class="experience-box">
+                <h2>12+</h2>
+                <p>عام من الخبرة</p>
+            </div>
+
+        </div>
+
+        <div class="about-text">
+
+            <p>
+                عيادة د. أحمد هي وجهتك للحصول على رعاية متكاملة
+                لصحة الفم والأسنان. نؤمن أن الرعاية الطبية الجيدة
+                تبدأ بالاهتمام بالمريض وفهم احتياجاته وتقديم
+                الحلول المناسبة لكل حالة.
+            </p>
+
+            <p>
+                نسعى دائمًا إلى توفير بيئة طبية مريحة،
+                مع الالتزام بمعايير النظافة والتعقيم
+                واستخدام التقنيات الحديثة في العلاج.
+            </p>
+
+            <div class="about-points">
+                <p>✓ اهتمام خاص بكل مريض</p>
+                <p>✓ أجهزة وتقنيات حديثة</p>
+                <p>✓ الالتزام بمعايير التعقيم</p>
+                <p>✓ متابعة مستمرة للحالات</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FEATURES -->
+<section class="section features-section" id="features">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-label">WHY CHOOSE US</span>
+
+            <h2>مميزات العيادة</h2>
+
+            <p>نسعى لتقديم أفضل تجربة طبية لكل مريض.</p>
+
+        </div>
+
+        <div class="features-grid">
+
+            <div class="feature-card">
+
+                <div class="feature-icon">✦</div>
+
+                <h3>أحدث الأجهزة</h3>
+
+                <p>
+                    استخدام أجهزة طبية حديثة تساعد على
+                    التشخيص الدقيق وتقديم العلاج المناسب.
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <div class="feature-icon">♡</div>
+
+                <h3>تعقيم مستمر</h3>
+
+                <p>
+                    الاهتمام بالنظافة والتعقيم للحفاظ
+                    على سلامة المرضى والفريق الطبي.
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <div class="feature-icon">✓</div>
+
+                <h3>متابعة دورية</h3>
+
+                <p>
+                    متابعة الحالة الصحية للمريض
+                    والاهتمام بتطور نتائج العلاج.
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <div class="feature-icon">✧</div>
+
+                <h3>راحة المريض</h3>
+
+                <p>
+                    توفير بيئة هادئة ومريحة
+                    مع الاهتمام باحتياجات كل مريض.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="copyright">
+        © 2026 عيادة ابتسامة - جميع الحقوق محفوظة
+    </div>
+
+</footer>
+
+
+<!-- WHATSAPP -->
+<a href="https://wa.me/201015066379" class="whatsapp" target="_blank">
+    WhatsApp
+</a>
+
+</body>
+</html>

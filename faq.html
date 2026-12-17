@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>الأسئلة الشائعة | عيادة ابتسامة</title>
+
+
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* =================================
+   GENERAL
+================================= */
+
+:root {
+    --burgundy: #6B0F2D;
+    --wine: #811D3A;
+    --gold: #D4AF37;
+    --beige: #f1ebe4;
+    --dusty-rose: #A14B63;
+    --cream: #FFFBF7;
+    --dark: #3B0A1A;
+    --muted: #8B7772;
+    --border: #E8D8CC;
+    --light-gold: #F8EEDB;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Tajawal', sans-serif;
+    background: var(--cream);
+    color: var(--dark);
+    line-height: 1.8;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+
+/* =================================
+   BUTTONS
+================================= */
+
+.main-btn {
+    display: inline-block;
+    background: var(--burgundy);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    border: 2px solid var(--burgundy);
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--dark);
+}
+
+
+/* =================================
+   HEADER - SAME AS HOME PAGE
+================================= */
+
+header {
+    background: var(--cream);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px rgba(228, 174, 192, 0.07);
+}
+
+.navbar {
+    height: 78px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    color: var(--burgundy);
+    font-size: 23px;
+    font-weight: 800;
+    line-height: 1.2;
+    flex-shrink: 0;
+}
+
+.logo span {
+    display: block;
+    font-size: 10px;
+    color: var(--muted);
+    letter-spacing: 2px;
+    direction: ltr;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+nav a {
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.login-btn {
+    border: 1px solid var(--burgundy);
+    color: var(--burgundy);
+    padding: 9px 17px;
+    border-radius: 7px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.login-btn:hover {
+    background: var(--beige);
+}
+
+
+/* =================================
+   FAQ HERO
+================================= */
+
+.faq-hero {
+    background: var(--beige);
+    text-align: center;
+    padding: 75px 0;
+}
+
+.section-label {
+    color: var(--dusty-rose);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.faq-hero h1 {
+    color: var(--burgundy);
+    font-size: 42px;
+    font-weight: 800;
+    margin: 12px 0;
+}
+
+.faq-hero p {
+    color: var(--muted);
+    font-size: 17px;
+    max-width: 700px;
+    margin: auto;
+}
+
+
+/* =================================
+   FAQ SECTION
+================================= */
+
+.faq-section {
+    padding: 85px 0;
+    background: var(--cream);
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    margin: 8px 0;
+    color: var(--burgundy);
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 16px;
+}
+
+
+/* FAQ LIST */
+
+.faq-list {
+    max-width: 900px;
+    margin: auto;
+}
+
+.faq-item {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    margin-bottom: 17px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.faq-item:hover {
+    border-color: var(--gold);
+    box-shadow: 0 5px 18px rgba(107, 15, 45, 0.06);
+}
+
+
+/* QUESTION */
+
+.faq-item summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 22px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    color: var(--burgundy);
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+
+/* PLUS ICON */
+
+.faq-icon {
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+    background: var(--beige);
+    color: var(--burgundy);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 23px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.faq-item[open] .faq-icon {
+    background: var(--burgundy);
+    color: white;
+    transform: rotate(45deg);
+}
+
+
+/* ANSWER */
+
+.faq-answer {
+    padding: 0 25px 23px;
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 2;
+    border-top: 1px solid var(--border);
+    padding-top: 17px;
+}
+
+
+/* =================================
+   CONTACT CTA
+================================= */
+
+.faq-contact {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 65px 0;
+}
+
+.faq-contact h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.faq-contact p {
+    color: var(--beige);
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.contact-btn {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--dark);
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 800;
+    transition: 0.3s;
+}
+
+.contact-btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    background: var(--dark);
+    color: white;
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,0.12);
+    padding: 18px;
+    font-size: 13px;
+    color: var(--beige);
+}
+
+
+/* =================================
+   WHATSAPP
+================================= */
+
+.whatsapp {
+    position: fixed;
+    left: 20px;
+    bottom: 20px;
+    z-index: 200;
+    background: #218C62;
+    color: white;
+    padding: 13px 20px;
+    border-radius: 50px;
+    font-weight: bold;
+}
+
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 1000px) {
+
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .navbar {
+        height: auto;
+        min-height: 75px;
+        flex-wrap: wrap;
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .faq-hero {
+        padding: 55px 0;
+    }
+
+    .faq-section {
+        padding: 60px 0;
+    }
+
+}
+
+
+@media (max-width: 520px) {
+
+    .container {
+        padding: 0 15px;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .nav-buttons {
+        gap: 7px;
+    }
+
+    .nav-buttons .main-btn,
+    .login-btn {
+        padding: 8px 11px;
+        font-size: 12px;
+    }
+
+    .faq-hero h1 {
+        font-size: 30px;
+    }
+
+    .faq-hero p {
+        font-size: 15px;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .faq-item summary {
+        font-size: 16px;
+        padding: 18px;
+    }
+
+    .faq-answer {
+        font-size: 14px;
+        padding: 15px 18px 20px;
+    }
+
+    .faq-contact h2 {
+        font-size: 24px;
+    }
+
+    .whatsapp {
+        left: 12px;
+        bottom: 12px;
+    }
+
+}
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container navbar">
+
+            <a href="index.html#home" class="logo">
+                🦷 ابتسامة
+                <span>Dental Clinic</span>
+            </a>
+
+            <nav>
+                <a href="index.html#home">الرئيسية</a>
+                <a href="about.html">عن العيادة</a>
+                <a href="services.html">الخدمات</a>
+                <a href="doctors.html">الأطباء</a>
+                <a href="blog.html">المدونة</a>
+                <a href="faq.html">الأسئلة الشائعة</a>
+                <a href="contact.html">تواصل معنا</a>
+            </nav>
+
+            <div class="nav-buttons">
+                <a href="login.html" class="login-btn">Login</a>
+                <a href="appointment.html" class="main-btn">احجز الآن</a>
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- FAQ HERO -->
+    <section class="faq-hero">
+
+        <div class="container">
+
+            <span class="section-label">FREQUENTLY ASKED QUESTIONS</span>
+
+            <h1>الأسئلة الشائعة</h1>
+
+            <p>
+                جمعنا لك أهم الأسئلة التي قد تدور في ذهنك
+                لمساعدتك في معرفة المزيد عن خدمات عيادة ابتسامة.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FAQ SECTION -->
+    <section class="faq-section">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span class="section-label">HOW CAN WE HELP YOU?</span>
+
+                <h2>إجابات على أسئلتك</h2>
+
+                <p>
+                    إذا كان لديك أي استفسار، ستجد هنا إجابات
+                    على أكثر الأسئلة التي تصل إلينا.
+                </p>
+
+            </div>
+
+
+            <div class="faq-list">
+
+                <!-- QUESTION 1 -->
+                <details class="faq-item">
+                    <summary>
+                        كيف يمكنني حجز موعد في العيادة؟
+                        <span class="faq-icon">+</span>
+                    </summary>
+
+                    <div class="faq-answer">
+                        يمكنك حجز موعد بسهولة من خلال الضغط على زر
+                        "احجز الآن" وملء بياناتك واختيار الخدمة المطلوبة،
+                        وسيتواصل معك فريق العيادة لتأكيد الموعد.
+                    </div>
+                </details>
+
+
+                <!-- QUESTION 2 -->
+                <details class="faq-item">
+                    <summary>
+                        هل يجب حجز موعد قبل زيارة العيادة؟
+                        <span class="faq-icon">+</span>
+                    </summary>
+
+                    <div class="faq-answer">
+                        يُفضل حجز موعد مسبقًا لضمان توافر الطبيب
+                        وتقليل وقت الانتظار، ويمكنك التواصل مع العيادة
+                        للاستفسار عن المواعيد المتاحة.
+                    </div>
+                </details>
+
+
+                <!-- QUESTION 3 -->
+                <details class="faq-item">
+                    <summary>
+                        ما الخدمات التي تقدمها عيادة ابتسامة؟
+                        <span class="faq-icon">+</span>
+                    </summary>
+
+                    <div class="faq-answer">
+                        نقدم مجموعة متنوعة من خدمات طب الأسنان،
+                        مثل الكشف والتنظيف، الحشو التجميلي، علاج الجذور،
+                        زراعة الأسنان، تجميل الأسنان، التقويم،
+                        علاج أسنان الأطفال وطوارئ الأسنان.
+                    </div>
+                </details>
+
+
+                <!-- QUESTION 4 -->
+                <details class="faq-item">
+                    <summary>
+                        هل تقدم العيادة خدمات تجميل الأسنان؟
+                        <span class="faq-icon">+</span>
+                    </summary>
+
+                    <div class="faq-answer">
+                        نعم، نقدم خدمات تجميل الأسنان مثل تبييض الأسنان
+                        وتحسين مظهر الابتسامة، ويحدد الطبيب الإجراء
+                        المناسب بعد فحص الحالة.
+                    </div>
+                </details>
+
+
+                <!-- QUESTION 5 -->
+                <details class="faq-item">
+                    <summary>
+                        هل تستقبل العيادة الأطفال؟
+                        <span class="faq-icon">+</span>
+                    </summary>
+
+                    <div class="faq-answer">
+                        نعم، نوفر خدمات خاصة بصحة أسنان الأطفال،
+                        مع الاهتمام بتوفير بيئة مريحة ومناسبة لهم.
+                    </div>
+                </details>
+
+
+                <!-- QUESTION 6 -->
+                <details class="faq-item">
+                    <summary>
+                        هل يمكن علاج تسوس الأسنان في زيارة واحدة؟
+                        <span class="faq-icon">+</span>
+                    </summary>
+
+                    <div class="faq-answer">
+                        يعتمد ذلك على حجم التسوس وحالة السن.
+                        بعض الحالات يمكن علاجها في زيارة واحدة،
+                        بينما قد تحتاج حالات أخرى إلى أكثر من زيارة.
+                    </div>
+                </details>
+
+
+                <!-- QUESTION 7 -->
+                <details class="faq-item">
+                    <summary>
+                        هل زراعة الأسنان مناسبة لجميع الأشخاص؟
+                        <span class="faq-icon">+</span>
+                    </summary>
+
+                    <div class="faq-answer">
+                        تختلف مناسبة زراعة الأسنان من شخص لآخر،
+                        ويحتاج الطبيب إلى فحص الأسنان واللثة
+                        وتقييم الحالة قبل تحديد إمكانية إجراء الزراعة.
+                    </div>
+                </details>
+
+
+                <!-- QUESTION 8 -->
+                <details class="faq-item">
+                    <summary>
+                        ماذا أفعل إذا شعرت بألم شديد في الأسنان؟
+                        <span class="faq-icon">+</span>
+                    </summary>
+
+                    <div class="faq-answer">
+                        يُفضل التواصل مع العيادة في أسرع وقت
+                        لتقييم الحالة وتحديد الإجراء المناسب،
+                        خاصة إذا كان الألم شديدًا أو مصحوبًا بتورم.
+                    </div>
+                </details>
+
+
+                <!-- QUESTION 9 -->
+                <details class="faq-item">
+                    <summary>
+                        كيف أعرف تكلفة العلاج؟
+                        <span class="faq-icon">+</span>
+                    </summary>
+
+                    <div class="faq-answer">
+                        تختلف تكلفة العلاج حسب نوع الخدمة
+                        وحالة الأسنان والإجراءات المطلوبة.
+                        يمكنك حجز موعد للكشف لمعرفة الخطة العلاجية
+                        والتكلفة المناسبة لحالتك.
+                    </div>
+                </details>
+
+
+                <!-- QUESTION 10 -->
+                <details class="faq-item">
+                    <summary>
+                        هل يمكنني تعديل موعد الحجز أو إلغاؤه؟
+                        <span class="faq-icon">+</span>
+                    </summary>
+
+                    <div class="faq-answer">
+                        يمكنك التواصل مع فريق العيادة قبل موعدك
+                        للاستفسار عن إمكانية تعديل الحجز أو إلغائه.
+                    </div>
+                </details>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT CTA -->
+    <section class="faq-contact">
+
+        <div class="container">
+
+            <h2>لم تجد إجابة لسؤالك؟</h2>
+
+            <p>
+                فريق عيادة ابتسامة جاهز لمساعدتك والإجابة
+                عن جميع استفساراتك.
+            </p>
+
+            <a href="contact.html" class="contact-btn">
+                تواصل معنا
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="copyright">
+            © 2026 عيادة ابتسامة - جميع الحقوق محفوظة
+        </div>
+    </footer>
+
+
+    <!-- WHATSAPP -->
+    <a href="https://wa.me/201015066379" class="whatsapp" target="_blank">
+        WhatsApp
+    </a>
+
+</body>
+</html>

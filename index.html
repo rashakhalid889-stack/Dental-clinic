@@ -10,6 +10,819 @@
     <link rel="stylesheet" href="style.css">
 
     <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* =================================
+   GENERAL
+================================= */
+
+:root {
+    --burgundy: #6B0F2D;
+    --wine: #811D3A;
+    --gold: #D4AF37;
+    --beige: #f1ebe4;
+    --dusty-rose: #A14B63;
+    --cream: #FFFBF7;
+    --dark: #3B0A1A;
+    --muted: #8B7772;
+    --border: #E8D8CC;
+    --light-gold: #F8EEDB;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Tajawal', sans-serif;
+    background: var(--cream);
+    color: var(--dark);
+    line-height: 1.8;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+section {
+    scroll-margin-top: 80px;
+}
+
+
+/* BUTTONS */
+
+.main-btn {
+    display: inline-block;
+    background: var(--burgundy);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    border: 2px solid var(--burgundy);
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--dark);
+}
+
+.outline-btn {
+    display: inline-block;
+    color: white;
+    border: 2px solid white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.outline-btn:hover {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--dark);
+}
+
+
+/* HEADER */
+
+header {
+    background: var(--cream);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px rgba(228, 174, 192, 0.07);
+}
+
+.navbar {
+    height: 78px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    color: var(--burgundy);
+    font-size: 23px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.logo span {
+    display: block;
+    font-size: 10px;
+    color: var(--muted);
+    letter-spacing: 2px;
+    direction: ltr;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.login-btn {
+    border: 1px solid var(--burgundy);
+    color: var(--burgundy);
+    padding: 9px 17px;
+    border-radius: 7px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background: var(--beige);
+}
+
+
+/* HERO */
+
+.hero {
+    min-height: 620px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    color: white;
+
+    background-image: url("./images/clinic.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        rgba(55, 35, 38, 0.75),
+        rgba(55, 35, 38, 0.75),
+        rgba(55, 35, 38, 0.75)
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+
+    display: grid;
+    grid-template-columns: 1.5fr 0.8fr;
+    gap: 50px;
+    align-items: center;
+
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.small-title {
+    color: var(--gold);
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.3;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    display: block;
+    color: var(--gold);
+}
+
+.hero-text > p {
+    color: var(--beige);
+    max-width: 560px;
+    margin-bottom: 25px;
+    font-size: 17px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.hero-stats {
+    display: flex;
+    gap: 45px;
+    margin-top: 40px;
+}
+
+.hero-stats h3 {
+    color: var(--gold);
+    font-size: 27px;
+}
+
+.hero-stats p {
+    color: var(--beige);
+    font-size: 14px;
+}
+
+.hero-card {
+    background: rgba(255,251,247,0.96);
+    color: var(--dark);
+    padding: 30px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+.hero-card-icon {
+    font-size: 55px;
+}
+
+.hero-card h3 {
+    margin: 10px 0;
+    font-size: 21px;
+}
+
+.hero-card p {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.hero-card a {
+    display: inline-block;
+    color: var(--burgundy);
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+
+/* SECTIONS */
+
+.section {
+    padding: 85px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-label {
+    color: var(--dusty-rose);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.section-heading h2,
+.about-text h2 {
+    font-size: 34px;
+    margin: 8px 0;
+    color: var(--burgundy);
+}
+
+.section-heading p {
+    color: var(--muted);
+}
+
+
+/* ABOUT */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.about-image {
+    position: relative;
+}
+
+.about-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+.experience-box {
+    position: absolute;
+    bottom: 20px;
+    left: -15px;
+
+    background: var(--burgundy);
+    color: white;
+    padding: 18px 30px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.experience-box h2 {
+    font-size: 30px;
+}
+
+.about-text > p {
+    color: var(--muted);
+    margin: 18px 0;
+}
+
+.about-points {
+    margin-bottom: 25px;
+}
+
+.about-points p {
+    margin-bottom: 9px;
+    color: var(--wine);
+    font-weight: 600;
+}
+
+
+/* WHY US */
+
+.why-section {
+    background: var(--beige);
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+
+/* SERVICES */
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.service-card {
+    background: white;
+    border: 1px solid var(--border);
+    padding: 25px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--gold);
+}
+
+.service-image {
+    width: 100%;
+    height: 180px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.service-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: 0.4s;
+}
+
+.service-card:hover .service-image img {
+    transform: scale(1.05);
+}
+
+.service-card h3 {
+    margin: 15px 0 8px;
+    color: var(--burgundy);
+}
+
+.service-card p {
+    color: var(--muted);
+    font-size: 14px;
+    min-height: 75px;
+}
+
+.service-card a {
+    display: inline-block;
+    color: var(--wine);
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+
+/* DOCTORS */
+
+.doctors-section {
+    background: var(--beige);
+}
+
+.doctors-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.doctor-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(59,10,26,0.06);
+    transition: 0.3s;
+}
+
+.doctor-card:hover {
+    transform: translateY(-7px) scale(1.02);
+}
+
+.doctor-card > img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    object-position: top;
+    transition: transform 0.5s ease;
+}
+
+.doctor-card:hover > img {
+    transform: scale(1.05);
+}
+
+.doctor-info {
+    padding: 23px;
+}
+
+.doctor-specialty {
+    color: var(--dusty-rose);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.doctor-info h3 {
+    font-size: 22px;
+    margin: 8px 0;
+    color: var(--burgundy);
+}
+
+.doctor-info p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.doctor-btn {
+    display: block;
+    background: var(--beige);
+    color: var(--burgundy);
+    text-align: center;
+    padding: 10px;
+    border-radius: 7px;
+    margin-top: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.doctor-btn:hover {
+    background: var(--burgundy);
+    color: white;
+}
+
+
+/* BOOKING STEPS */
+
+.booking-steps {
+    background: var(--dark);
+    color: white;
+}
+
+.booking-steps .section-heading h2 {
+    color: white;
+}
+
+.booking-steps .section-heading p {
+    color: var(--beige);
+}
+
+.booking-steps .section-label {
+    color: var(--gold);
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.step-card {
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(212,175,55,0.25);
+    padding: 30px;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.step-number {
+    width: 55px;
+    height: 55px;
+    margin: auto;
+
+    background: var(--gold);
+    color: var(--dark);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.step-card h3 {
+    margin: 15px 0 8px;
+}
+
+.step-card p {
+    color: var(--beige);
+    font-size: 14px;
+}
+
+
+/* REVIEWS */
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.review-card {
+    background: white;
+    padding: 28px;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+}
+
+.stars {
+    color: var(--gold);
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.review-card p {
+    color: var(--muted);
+    margin-bottom: 18px;
+}
+
+.review-card h3 {
+    color: var(--burgundy);
+}
+
+
+/* FOOTER */
+
+footer {
+    background: var(--dark);
+    color: white;
+    padding-top: 55px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 35px;
+    padding-bottom: 40px;
+}
+
+.footer-grid h2 {
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+.footer-grid h3 {
+    margin-bottom: 15px;
+}
+
+.footer-grid p,
+.footer-grid a {
+    display: block;
+    color: var(--beige);
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.footer-grid a:hover {
+    color: var(--gold);
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,0.12);
+    padding: 18px;
+    font-size: 13px;
+    color: var(--beige);
+}
+
+.admin-link {
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.admin-link:hover {
+    color: var(--gold);
+}
+
+
+/* WHATSAPP */
+
+.whatsapp {
+    position: fixed;
+    left: 20px;
+    bottom: 20px;
+    z-index: 200;
+
+    background: #218C62;
+    color: white;
+    padding: 13px 20px;
+    border-radius: 50px;
+    font-weight: bold;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .services-grid,
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        height: auto;
+        min-height: 75px;
+        flex-wrap: wrap;
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .hero {
+        min-height: auto;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .hero-card {
+        max-width: 400px;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .doctors-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .reviews-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .section {
+        padding: 60px 0;
+    }
+}
+
+@media (max-width: 520px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .nav-buttons {
+        gap: 7px;
+    }
+
+    .nav-buttons .main-btn,
+    .login-btn {
+        padding: 8px 11px;
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 37px;
+    }
+
+    .hero-stats {
+        gap: 20px;
+    }
+
+    .hero-stats h3 {
+        font-size: 22px;
+    }
+
+    .hero-stats p {
+        font-size: 12px;
+    }
+
+    .section-heading h2,
+    .about-text h2 {
+        font-size: 27px;
+    }
+
+    .services-grid,
+    .features-grid,
+    .doctors-grid,
+    .steps-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .doctor-card > img {
+        height: 300px;
+    }
+
+    .about-image img {
+        height: 300px;
+    }
+
+    .experience-box {
+        left: 10px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .whatsapp {
+        left: 12px;
+        bottom: 12px;
+    }
+}
+    </style>
 </head>
 
 <body>
@@ -25,11 +838,12 @@
 
         <nav>
             <a href="#home">الرئيسية</a>
-            <a href="#about">عن العيادة</a>
-            <a href="#services">الخدمات</a>
+            <a href="about.html">عن العيادة</a>
+            <a href="services.html">الخدمات</a>
             <a href="doctors.html">الأطباء</a>
-            <a href="#prices">الأسعار</a>
-            <a href="#contact">تواصل معنا</a>
+            <a href="blog.html">المدونة</a>
+            <a href="faq.html">الأسئلة الشائعة</a>
+            <a href="contact.html">تواصل معنا</a>
         </nav>
 
         <div class="nav-buttons">
@@ -285,66 +1099,6 @@
                 <h3>زراعة الأسنان</h3>
 
                 <p>تعويض الأسنان المفقودة بزراعة أسنان ثابتة لاستعادة الابتسامة ووظيفة المضغ.</p>
-
-                <a href="appointment.html">احجز الآن ←</a>
-
-            </div>
-
-
-            <div class="service-card">
-
-                <div class="service-image">
-                    <img src="images/whitening.jpg" alt="تجميل الأسنان">
-                </div>
-
-                <h3>تجميل الأسنان</h3>
-
-                <p>تبييض الأسنان وتحسين مظهر الابتسامة للحصول على أسنان أكثر إشراقًا.</p>
-
-                <a href="appointment.html">احجز الآن ←</a>
-
-            </div>
-
-
-            <div class="service-card">
-
-                <div class="service-image">
-                    <img src="images/Download Perfect white smile Image - Teeth, Smile, Dental _ StockCake.jpg" alt="تقويم الأسنان">
-                </div>
-
-                <h3>تقويم الأسنان</h3>
-
-                <p>تصحيح ترتيب الأسنان وتحسين إطباق الفكين للحصول على ابتسامة متناسقة.</p>
-
-                <a href="appointment.html">احجز الآن ←</a>
-
-            </div>
-
-
-            <div class="service-card">
-
-                <div class="service-image">
-                    <img src="images/kids.jpg" alt="أسنان الأطفال">
-                </div>
-
-                <h3>أسنان الأطفال</h3>
-
-                <p>رعاية خاصة وعلاج مناسب لأسنان الأطفال في بيئة مريحة وآمنة.</p>
-
-                <a href="appointment.html">احجز الآن ←</a>
-
-            </div>
-
-
-            <div class="service-card">
-
-                <div class="service-image">
-                    <img src="images/emergency.jpg" alt="طوارئ الأسنان">
-                </div>
-
-                <h3>طوارئ الأسنان</h3>
-
-                <p>استقبال حالات طوارئ الأسنان وتقديم الرعاية اللازمة في أسرع وقت.</p>
 
                 <a href="appointment.html">احجز الآن ←</a>
 

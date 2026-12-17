@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>مدونة عيادة ابتسامة</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* GENERAL */
+:root {
+    --burgundy: #6B0F2D;
+    --wine: #811D3A;
+    --gold: #D4AF37;
+    --beige: #f1ebe4;
+    --dusty-rose: #A14B63;
+    --cream: #FFFBF7;
+    --dark: #3B0A1A;
+    --muted: #8B7772;
+    --border: #E8D8CC;
+    --light-gold: #F8EEDB;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Tajawal', sans-serif;
+    background: var(--cream);
+    color: var(--dark);
+    line-height: 1.8;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+section {
+    scroll-margin-top: 80px;
+}
+
+
+/* BUTTONS */
+.main-btn {
+    display: inline-block;
+    background: var(--burgundy);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    border: 2px solid var(--burgundy);
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--dark);
+}
+
+
+/* HEADER - SAME AS HOME */
+header {
+    background: var(--cream);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px rgba(228,174,192,0.07);
+}
+
+.navbar {
+    height: 78px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    color: var(--burgundy);
+    font-size: 23px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.logo span {
+    display: block;
+    font-size: 10px;
+    color: var(--muted);
+    letter-spacing: 2px;
+    direction: ltr;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.login-btn {
+    border: 1px solid var(--burgundy);
+    color: var(--burgundy);
+    padding: 9px 17px;
+    border-radius: 7px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background: var(--beige);
+}
+
+
+/* BLOG HERO */
+.blog-hero {
+    background: var(--light-gold);
+    text-align: center;
+    padding: 85px 20px;
+}
+
+.section-label {
+    color: var(--dusty-rose);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.blog-hero h1 {
+    color: var(--burgundy);
+    font-size: 45px;
+    margin: 10px 0;
+}
+
+.blog-hero p {
+    color: var(--muted);
+    font-size: 17px;
+    max-width: 650px;
+    margin: auto;
+}
+
+
+/* SECTIONS */
+.section {
+    padding: 85px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    margin: 8px 0;
+    color: var(--burgundy);
+}
+
+.section-heading p {
+    color: var(--muted);
+}
+
+
+
+
+/* BLOG CARDS */
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    align-items: start;
+}
+
+.blog-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+
+    height: fit-content;
+    align-self: start;
+}
+
+.blog-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold);
+    box-shadow: 0 10px 25px rgba(59,10,26,0.08);
+}
+
+.blog-card > img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.blog-content {
+    padding: 23px;
+}
+
+.blog-category {
+    display: inline-block;
+    background: var(--light-gold);
+    color: var(--wine);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.blog-content h3 {
+    color: var(--burgundy);
+    font-size: 21px;
+    margin: 12px 0 8px;
+}
+
+.blog-content > p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* READ MORE */
+details {
+    margin-top: 15px;
+    border-top: 1px solid var(--border);
+    padding-top: 12px;
+}
+
+details summary {
+    color: var(--wine);
+    font-weight: bold;
+    cursor: pointer;
+    list-style: none;
+}
+
+details summary::-webkit-details-marker {
+    display: none;
+}
+
+details summary:hover {
+    color: var(--gold);
+}
+
+details p {
+    background: var(--light-gold);
+    color: var(--dark);
+    padding: 15px;
+    margin-top: 12px;
+    border-radius: 10px;
+    font-size: 14px;
+    line-height: 2;
+}
+
+
+/* FOOTER - SAME AS HOME */
+footer {
+    background: var(--dark);
+    color: white;
+    padding-top: 55px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 35px;
+    padding-bottom: 40px;
+}
+
+.footer-grid h2 {
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+.footer-grid h3 {
+    margin-bottom: 15px;
+}
+
+.footer-grid p,
+.footer-grid a {
+    display: block;
+    color: var(--beige);
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.footer-grid a:hover {
+    color: var(--gold);
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,0.12);
+    padding: 18px;
+    font-size: 13px;
+    color: var(--beige);
+}
+
+
+/* WHATSAPP */
+.whatsapp {
+    position: fixed;
+    left: 20px;
+    bottom: 20px;
+    z-index: 200;
+    background: #218C62;
+    color: white;
+    padding: 13px 20px;
+    border-radius: 50px;
+    font-weight: bold;
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 1000px) {
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        height: auto;
+        min-height: 75px;
+        flex-wrap: wrap;
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .blog-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .section {
+        padding: 60px 0;
+    }
+}
+
+@media (max-width: 520px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .nav-buttons {
+        gap: 7px;
+    }
+
+    .nav-buttons .main-btn,
+    .login-btn {
+        padding: 8px 11px;
+        font-size: 12px;
+    }
+
+    .blog-hero {
+        padding: 60px 15px;
+    }
+
+    .blog-hero h1 {
+        font-size: 34px;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .blog-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .whatsapp {
+        left: 12px;
+        bottom: 12px;
+    }
+}
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="container navbar">
+
+        <a href="index.html" class="logo">
+            🦷 ابتسامة
+            <span>Dental Clinic</span>
+        </a>
+
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="about.html">عن العيادة</a>
+            <a href="services.html">الخدمات</a>
+            <a href="doctors.html">الأطباء</a>
+            <a href="blog.html">المدونة</a>
+            <a href="faq.html">الأسئلة الشائعة</a>
+            <a href="contact.html">تواصل معنا</a>
+        </nav>
+
+        <div class="nav-buttons">
+            <a href="login.html" class="login-btn">Login</a>
+            <a href="appointment.html" class="main-btn">احجز الآن</a>
+        </div>
+
+    </div>
+</header>
+
+
+<!-- BLOG HERO -->
+<section class="blog-hero">
+
+    <div class="container">
+        <span class="section-label">OUR BLOG</span>
+
+        <h1>مدونة ابتسامة</h1>
+
+        <p>
+            معلومات طبية ونصائح مفيدة للحفاظ على صحة أسنانك
+            والحصول على ابتسامة جميلة وصحية.
+        </p>
+    </div>
+
+</section>
+
+
+<!-- BLOG ARTICLES -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">LATEST ARTICLES</span>
+            <h2>اكتشف أحدث مقالاتنا</h2>
+            <p>كل ما تحتاج معرفته عن صحة وجمال الأسنان.</p>
+        </div>
+
+        <div class="blog-grid">
+
+            <!-- ARTICLE 1 -->
+            <article class="blog-card">
+
+                <img src="./images/ALDON.jpeg" alt="أسنان صحية">
+
+                <div class="blog-content">
+
+                    <span class="blog-category">العناية بالأسنان</span>
+
+                    <h3>أفضل 5 نصائح لأسنان صحية</h3>
+
+                    <p>
+                        اكتشف أفضل النصائح للحفاظ على صحة أسنانك
+                        والحصول على ابتسامة جميلة.
+                    </p>
+
+                    <details>
+                        <summary>اقرأ المزيد ←</summary>
+
+                        <p>
+                            الأسنان الصحية من أهم علامات الاهتمام بصحة الفم.
+                            للحفاظ عليها يجب غسل الأسنان مرتين يومياً
+                            باستخدام فرشاة ومعجون مناسب.
+                            كما يجب استخدام خيط الأسنان لإزالة بقايا الطعام
+                            بين الأسنان، وتقليل تناول السكريات،
+                            وزيارة طبيب الأسنان بانتظام.
+                            الاهتمام اليومي بالأسنان يساعد على الوقاية
+                            من التسوس ومشكلات اللثة.
+                        </p>
+
+                    </details>
+
+                </div>
+
+            </article>
+
+
+            <!-- ARTICLE 2 -->
+            <article class="blog-card">
+
+                <img src="./images/amk aldon.jpeg" alt="تبييض الأسنان">
+
+                <div class="blog-content">
+
+                    <span class="blog-category">تجميل الأسنان</span>
+
+                    <h3>فوائد تبييض الأسنان</h3>
+
+                    <p>
+                        تعرف على فوائد تبييض الأسنان وكيف يساعدك
+                        في الحصول على ابتسامة مشرقة.
+                    </p>
+
+                    <details>
+                        <summary>اقرأ المزيد ←</summary>
+
+                        <p>
+                            تبييض الأسنان هو إجراء تجميلي يساعد على
+                            تقليل التصبغات والبقع الموجودة على الأسنان.
+                            قد تنتج هذه التصبغات عن بعض الأطعمة والمشروبات.
+                            يساعد التبييض على تحسين مظهر الابتسامة،
+                            ولكن يجب اختيار الطريقة المناسبة تحت إشراف
+                            طبيب الأسنان للحفاظ على صحة الأسنان واللثة.
+                        </p>
+
+                    </details>
+
+                </div>
+
+            </article>
+
+
+            <!-- ARTICLE 3 -->
+            <article class="blog-card">
+
+                <img src="./images/cr7.jpeg" alt="تقويم الأسنان">
+
+                <div class="blog-content">
+
+                    <span class="blog-category">تقويم الأسنان</span>
+
+                    <h3>كيفية العناية بتقويم الأسنان</h3>
+
+                    <p>
+                        تعرف على الطرق الصحيحة للعناية بتقويم
+                        الأسنان والحفاظ على نظافتها.
+                    </p>
+
+                    <details>
+                        <summary>اقرأ المزيد ←</summary>
+
+                        <p>
+                            تقويم الأسنان هو وسيلة طبية تساعد على
+                            تصحيح ترتيب الأسنان وتحسين إطباق الفكين.
+                            يجب تنظيف الأسنان والتقويم جيداً بعد الوجبات،
+                            واستخدام فرشاة مناسبة للوصول إلى المناطق
+                            المحيطة بالتقويم.
+                            كما يُفضل الالتزام بتعليمات الطبيب
+                            ومواعيد الزيارة الدورية.
+                        </p>
+
+                    </details>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer id="contact">
+
+    <div class="container footer-grid">
+
+        <div>
+            <h2>🦷 عيادة ابتسامة</h2>
+            <p>رعاية متكاملة لصحة وجمال ابتسامتك.</p>
+        </div>
+
+        <div>
+            <h3>روابط سريعة</h3>
+            <a href="index.html#home">الرئيسية</a>
+            <a href="index.html#services">خدماتنا</a>
+            <a href="doctors.html">الأطباء</a>
+            <a href="appointment.html">الحجز</a>
+        </div>
+
+        <div>
+            <h3>تواصل معنا</h3>
+            <p>📞 0100 000 0000</p>
+            <p>📍 مدينة نصر - القاهرة</p>
+            <p>✉ info@example.com</p>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 عيادة ابتسامة - جميع الحقوق محفوظة
+    </div>
+
+</footer>
+
+
+<!-- WHATSAPP -->
+<a href="https://wa.me/201015066379" class="whatsapp" target="_blank">
+    WhatsApp
+</a>
+
+</body>
+</html>

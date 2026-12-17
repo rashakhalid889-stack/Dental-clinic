@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>خدماتنا | عيادة ابتسامة</title>
+
+   
+
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+    /* =================================
+   GENERAL
+================================= */
+
+:root {
+    --burgundy: #6B0F2D;
+    --wine: #811D3A;
+    --gold: #D4AF37;
+    --beige: #f1ebe4;
+    --dusty-rose: #A14B63;
+    --cream: #FFFBF7;
+    --dark: #3B0A1A;
+    --muted: #8B7772;
+    --border: #E8D8CC;
+    --light-gold: #F8EEDB;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Tajawal', sans-serif;
+    background: var(--cream);
+    color: var(--dark);
+    line-height: 1.8;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+section {
+    scroll-margin-top: 80px;
+}
+
+
+/* =================================
+   BUTTONS
+================================= */
+
+.main-btn {
+    display: inline-block;
+    background: var(--burgundy);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    border: 2px solid var(--burgundy);
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--dark);
+}
+
+
+/* =================================
+   HEADER - SAME AS HOME PAGE
+================================= */
+
+header {
+    background: var(--cream);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px rgba(228, 174, 192, 0.07);
+}
+
+.navbar {
+    height: 78px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    color: var(--burgundy);
+    font-size: 23px;
+    font-weight: 800;
+    line-height: 1.2;
+    flex-shrink: 0;
+}
+
+.logo span {
+    display: block;
+    font-size: 10px;
+    color: var(--muted);
+    letter-spacing: 2px;
+    direction: ltr;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+nav a {
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.login-btn {
+    border: 1px solid var(--burgundy);
+    color: var(--burgundy);
+    padding: 9px 17px;
+    border-radius: 7px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.login-btn:hover {
+    background: var(--beige);
+}
+
+
+/* =================================
+   SERVICES SECTION
+================================= */
+
+.section {
+    padding: 85px 0;
+}
+
+.services-section {
+    background: var(--cream);
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-label {
+    color: var(--dusty-rose);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    margin: 8px 0;
+    color: var(--burgundy);
+}
+
+.section-heading p {
+    color: var(--muted);
+}
+
+
+/* =================================
+   SERVICES CARDS
+================================= */
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.service-card {
+    background: white;
+    border: 1px solid var(--border);
+    padding: 25px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--gold);
+}
+
+.service-image {
+    width: 100%;
+    height: 180px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.service-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.service-card:hover .service-image img {
+    transform: scale(1.05);
+}
+
+.service-card h3 {
+    margin: 15px 0 8px;
+    color: var(--burgundy);
+    font-size: 20px;
+}
+
+.service-card p {
+    color: var(--muted);
+    font-size: 14px;
+    min-height: 75px;
+}
+
+.service-card a {
+    display: inline-block;
+    color: var(--wine);
+    font-weight: bold;
+    margin-top: 12px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.service-card a:hover {
+    color: var(--gold);
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    background: var(--dark);
+    color: white;
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,0.12);
+    padding: 18px;
+    font-size: 13px;
+    color: var(--beige);
+}
+
+
+/* =================================
+   WHATSAPP
+================================= */
+
+.whatsapp {
+    position: fixed;
+    left: 20px;
+    bottom: 20px;
+    z-index: 200;
+
+    background: #218C62;
+    color: white;
+    padding: 13px 20px;
+    border-radius: 50px;
+    font-weight: bold;
+}
+
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 1000px) {
+
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .navbar {
+        height: auto;
+        min-height: 75px;
+        flex-wrap: wrap;
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .section {
+        padding: 60px 0;
+    }
+
+}
+
+
+@media (max-width: 520px) {
+
+    .container {
+        padding: 0 15px;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .nav-buttons {
+        gap: 7px;
+    }
+
+    .nav-buttons .main-btn,
+    .login-btn {
+        padding: 8px 11px;
+        font-size: 12px;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-card p {
+        min-height: auto;
+    }
+
+    .whatsapp {
+        left: 12px;
+        bottom: 12px;
+    }
+
+}
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container navbar">
+
+            <a href="index.html#home" class="logo">
+                🦷 ابتسامة
+                <span>Dental Clinic</span>
+            </a>
+
+            <nav>
+                <a href="index.html#home">الرئيسية</a>
+                <a href="about.html">عن العيادة</a>
+                <a href="services.html">الخدمات</a>
+                <a href="doctors.html">الأطباء</a>
+                <a href="blog.html">المدونة</a>
+                <a href="faq.html">الأسئلة الشائعة</a>
+                <a href="contact.html">تواصل معنا</a>
+            </nav>
+
+            <div class="nav-buttons">
+                <a href="login.html" class="login-btn">Login</a>
+                <a href="appointment.html" class="main-btn">احجز الآن</a>
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- SERVICES -->
+    <section class="section services-section">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-label">OUR SERVICES</span>
+                <h2>خدماتنا الطبية</h2>
+                <p>كل ما تحتاجه لصحة أسنانك في مكان واحد.</p>
+            </div>
+
+            <div class="services-grid">
+
+                <!-- SERVICE 1 -->
+                <div class="service-card">
+
+                    <div class="service-image">
+                        <img src="images/cleaning.jpg" alt="الكشف وتنظيف الأسنان">
+                    </div>
+
+                    <h3>الكشف والتنظيف</h3>
+
+                    <p>فحص شامل للأسنان وتنظيف الجير وتلميع الأسنان.</p>
+
+                    <a href="appointment.html">احجز الآن ←</a>
+
+                </div>
+
+
+                <!-- SERVICE 2 -->
+                <div class="service-card">
+
+                    <div class="service-image">
+                        <img src="images/filling.jpg" alt="الحشو التجميلي">
+                    </div>
+
+                    <h3>الحشو التجميلي</h3>
+
+                    <p>علاج التسوس باستخدام حشوات تجميلية بلون الأسنان الطبيعي.</p>
+
+                    <a href="appointment.html">احجز الآن ←</a>
+
+                </div>
+
+
+                <!-- SERVICE 3 -->
+                <div class="service-card">
+
+                    <div class="service-image">
+                        <img src="images/root-canal.jpg" alt="علاج الجذور">
+                    </div>
+
+                    <h3>علاج الجذور</h3>
+
+                    <p>علاج العصب والتخلص من الألم والالتهاب مع الحفاظ على الأسنان الطبيعية.</p>
+
+                    <a href="appointment.html">احجز الآن ←</a>
+
+                </div>
+
+
+                <!-- SERVICE 4 -->
+                <div class="service-card">
+
+                    <div class="service-image">
+                        <img src="images/Стоматологічні клініки Люмі-Дент💙.jpg" alt="زراعة الأسنان">
+                    </div>
+
+                    <h3>زراعة الأسنان</h3>
+
+                    <p>تعويض الأسنان المفقودة بزراعة أسنان ثابتة لاستعادة الابتسامة ووظيفة المضغ.</p>
+
+                    <a href="appointment.html">احجز الآن ←</a>
+
+                </div>
+
+
+                <!-- SERVICE 5 -->
+                <div class="service-card">
+
+                    <div class="service-image">
+                        <img src="images/whitening.jpg" alt="تجميل الأسنان">
+                    </div>
+
+                    <h3>تجميل الأسنان</h3>
+
+                    <p>تبييض الأسنان وتحسين مظهر الابتسامة للحصول على أسنان أكثر إشراقًا.</p>
+
+                    <a href="appointment.html">احجز الآن ←</a>
+
+                </div>
+
+
+                <!-- SERVICE 6 -->
+                <div class="service-card">
+
+                    <div class="service-image">
+                        <img src="images/Download Perfect white smile Image - Teeth, Smile, Dental _ StockCake.jpg" alt="تقويم الأسنان">
+                    </div>
+
+                    <h3>تقويم الأسنان</h3>
+
+                    <p>تصحيح ترتيب الأسنان وتحسين إطباق الفكين للحصول على ابتسامة متناسقة.</p>
+
+                    <a href="appointment.html">احجز الآن ←</a>
+
+                </div>
+
+
+                <!-- SERVICE 7 -->
+                <div class="service-card">
+
+                    <div class="service-image">
+                        <img src="images/kids.jpg" alt="أسنان الأطفال">
+                    </div>
+
+                    <h3>أسنان الأطفال</h3>
+
+                    <p>رعاية خاصة وعلاج مناسب لأسنان الأطفال في بيئة مريحة وآمنة.</p>
+
+                    <a href="appointment.html">احجز الآن ←</a>
+
+                </div>
+
+
+                <!-- SERVICE 8 -->
+                <div class="service-card">
+
+                    <div class="service-image">
+                        <img src="images/emergency.jpg" alt="طوارئ الأسنان">
+                    </div>
+
+                    <h3>طوارئ الأسنان</h3>
+
+                    <p>استقبال حالات طوارئ الأسنان وتقديم الرعاية اللازمة في أسرع وقت.</p>
+
+                    <a href="appointment.html">احجز الآن ←</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="copyright">
+            © 2026 عيادة ابتسامة - جميع الحقوق محفوظة
+        </div>
+    </footer>
+
+
+    <!-- WHATSAPP -->
+    <a href="https://wa.me/201015066379" class="whatsapp" target="_blank">
+        WhatsApp
+    </a>
+
+</body>
+</html>

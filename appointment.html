@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>حجز موعد | عيادة ابتسامة</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --burgundy: #6B0F2D;
+            --wine: #811D3A;
+            --gold: #D4AF37;
+            --beige: #f1ebe4;
+            --dusty-rose: #A14B63;
+            --cream: #FFFBF7;
+            --dark: #3B0A1A;
+            --muted: #8B7772;
+            --border: #E8D8CC;
+            --light-gold: #F8EEDB;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background: var(--cream);
+            color: var(--dark);
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 0 20px;
+        }
+
+        /* Navbar */
+
+        header {
+            background: var(--cream);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 3px 15px rgba(107, 15, 45, 0.07);
+        }
+
+        .navbar {
+            min-height: 80px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .logo {
+            color: var(--burgundy);
+            font-size: 24px;
+            font-weight: 800;
+            white-space: nowrap;
+        }
+
+        .logo span {
+            display: block;
+            font-size: 11px;
+            color: var(--muted);
+            letter-spacing: 2px;
+            direction: ltr;
+            text-align: center;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 17px;
+            white-space: nowrap;
+        }
+
+        nav a {
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--dark);
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--gold);
+        }
+
+        /* Login Button */
+
+       .login-btn {
+    border: 1px solid var(--burgundy);
+    color: var(--burgundy);
+    padding: 9px 17px;
+    border-radius: 7px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.login-btn:hover {
+    background: var(--beige);
+}
+
+     
+
+       
+
+        /* Page Heading */
+
+        .page-heading {
+            text-align: center;
+            padding: 55px 20px 40px;
+            background: linear-gradient(135deg, #F8EDE8, #FFFBF7);
+        }
+
+        .page-heading h1 {
+            font-size: 43px;
+            color: var(--burgundy);
+            margin-bottom: 8px;
+            font-weight: 800;
+        }
+
+        .page-heading p {
+            font-size: 20px;
+            color: var(--muted);
+        }
+
+        .heading-line {
+            width: 65px;
+            height: 4px;
+            background: var(--gold);
+            border-radius: 10px;
+            margin: 15px auto 0;
+        }
+
+        /* Booking Section */
+
+        .booking-section {
+            padding: 55px 0 75px;
+        }
+
+        .booking-box {
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: 35px;
+            align-items: center;
+            background: white;
+            padding: 40px;
+            border: 1px solid var(--border);
+            border-radius: 22px;
+            box-shadow: 0 10px 35px rgba(107, 15, 45, 0.07);
+        }
+
+        /* Form */
+
+        .booking-form h2 {
+            color: var(--burgundy);
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+
+        .form-description {
+            color: var(--muted);
+            font-size: 16px;
+            margin-bottom: 25px;
+        }
+
+        .form-group {
+            margin-bottom: 19px;
+        }
+
+        .form-group label {
+            display: block;
+            color: var(--dark);
+            font-size: 17px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 14px 16px;
+            border: 1px solid var(--border);
+            border-radius: 9px;
+            background: #FFFCFA;
+            color: var(--dark);
+            font-family: 'Tajawal', sans-serif;
+            font-size: 16px;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: var(--gold);
+            box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.12);
+        }
+
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: #A99A94;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 115px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .booking-btn {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 10px;
+            background: var(--burgundy);
+            color: white;
+            font-family: 'Tajawal', sans-serif;
+            font-size: 19px;
+            font-weight: 800;
+            cursor: pointer;
+            transition: 0.3s;
+            margin-top: 8px;
+        }
+
+        .booking-btn:hover {
+            background: var(--wine);
+            color: var(--gold);
+            transform: translateY(-2px);
+        }
+
+        /* Illustration */
+
+        .booking-image {
+            background: linear-gradient(145deg, #F8EDE8, #F8EEDB);
+            min-height: 490px;
+            border-radius: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .booking-image::before {
+            content: "";
+            position: absolute;
+            width: 250px;
+            height: 250px;
+            background: rgba(212, 175, 55, 0.12);
+            border-radius: 50%;
+            top: -90px;
+            right: -80px;
+        }
+
+        .booking-image::after {
+            content: "";
+            position: absolute;
+            width: 200px;
+            height: 200px;
+            background: rgba(107, 15, 45, 0.06);
+            border-radius: 50%;
+            bottom: -80px;
+            left: -60px;
+        }
+
+        .illustration {
+            position: relative;
+            z-index: 1;
+            width: 250px;
+            height: 250px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .calendar {
+            width: 190px;
+            height: 190px;
+            background: white;
+            border: 8px solid var(--burgundy);
+            border-radius: 20px;
+            position: relative;
+            box-shadow: 0 12px 25px rgba(59, 10, 26, 0.12);
+            padding-top: 65px;
+        }
+
+        .calendar-top {
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 48px;
+            background: var(--burgundy);
+            border-radius: 9px 9px 0 0;
+        }
+
+        .calendar-top::before,
+        .calendar-top::after {
+            content: "";
+            position: absolute;
+            top: -15px;
+            width: 12px;
+            height: 32px;
+            background: var(--gold);
+            border: 3px solid white;
+            border-radius: 8px;
+        }
+
+        .calendar-top::before {
+            right: 35px;
+        }
+
+        .calendar-top::after {
+            left: 35px;
+        }
+
+        .calendar-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 9px;
+            padding: 5px 15px;
+        }
+
+        .calendar-grid span {
+            width: 25px;
+            height: 25px;
+            border: 2px solid #D8C8C0;
+            border-radius: 5px;
+            background: #FFF9F4;
+        }
+
+        .calendar-grid span:nth-child(6) {
+            background: var(--gold);
+            border-color: var(--gold);
+        }
+
+        .tooth {
+            position: absolute;
+            font-size: 115px;
+            bottom: -20px;
+            left: -15px;
+            filter: drop-shadow(0 8px 5px rgba(59, 10, 26, 0.13));
+        }
+
+        .image-text {
+            position: relative;
+            z-index: 1;
+            margin-top: 35px;
+        }
+
+        .image-text h3 {
+            font-size: 25px;
+            color: var(--burgundy);
+            margin-bottom: 8px;
+        }
+
+        .image-text p {
+            color: var(--muted);
+            font-size: 17px;
+            max-width: 280px;
+        }
+
+        .booking-note {
+            margin-top: 22px;
+            padding: 14px;
+            background: var(--light-gold);
+            border-right: 4px solid var(--gold);
+            border-radius: 8px;
+            color: var(--dark);
+            font-size: 15px;
+        }
+
+        /* Footer */
+
+        footer {
+            background: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 22px 15px;
+            font-size: 15px;
+        }
+
+        /* Responsive */
+
+        @media (max-width: 1100px) {
+            .navbar {
+                flex-wrap: wrap;
+                justify-content: center;
+                padding: 15px 0;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+        }
+
+        @media (max-width: 800px) {
+            .booking-box {
+                grid-template-columns: 1fr;
+                padding: 25px;
+            }
+
+            .booking-image {
+                min-height: 400px;
+                grid-row: 1;
+            }
+
+            .page-heading h1 {
+                font-size: 34px;
+            }
+        }
+
+        @media (max-width: 550px) {
+            .form-row {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+
+            .booking-box {
+                padding: 18px;
+            }
+
+            .booking-image {
+                min-height: 350px;
+            }
+
+            .page-heading {
+                padding: 40px 15px 30px;
+            }
+
+            .page-heading h1 {
+                font-size: 30px;
+            }
+
+            .page-heading p {
+                font-size: 17px;
+            }
+
+            nav a {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <header>
+        <div class="container navbar">
+
+            <a href="index.html#home" class="logo">
+                🦷 ابتسامة
+                <span>Dental Clinic</span>
+            </a>
+
+            <nav>
+                <a href="index.html#home">الرئيسية</a>
+                <a href="about.html">عن العيادة</a>
+                <a href="services.html">الخدمات</a>
+                <a href="doctors.html">الأطباء</a>
+                <a href="blog.html">المدونة</a>
+                <a href="faq.html">الأسئلة الشائعة</a>
+                <a href="contact.html">تواصل معنا</a>
+            </nav>
+
+            <a href="login.html" class="login-btn">Login</a>
+
+            
+
+        </div>
+    </header>
+
+
+    <!-- Page Heading -->
+
+    <section class="page-heading">
+
+        <h1>احجز موعدك الآن</h1>
+
+        <p>ابتسامتك تستحق أفضل رعاية، احجز زيارتك بسهولة</p>
+
+        <div class="heading-line"></div>
+
+    </section>
+
+
+    <!-- Booking Section -->
+
+    <section class="booking-section">
+
+        <div class="container">
+
+            <div class="booking-box">
+
+                <!-- Booking Form -->
+
+                <div class="booking-form">
+
+                    <h2>بيانات الحجز</h2>
+
+                    <p class="form-description">
+                        من فضلك املأ البيانات التالية لحجز موعدك في عيادة ابتسامة.
+                    </p>
+
+                    <form action="#" method="post">
+
+                        <div class="form-group">
+
+                            <label for="name">الاسم بالكامل *</label>
+
+                            <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                placeholder="اكتب اسمك بالكامل"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="phone">رقم الهاتف *</label>
+
+                            <input
+                                type="tel"
+                                id="phone"
+                                name="phone"
+                                placeholder="مثال: 01012345678"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="service">اختر الخدمة المطلوبة *</label>
+
+                            <select id="service" name="service" required>
+
+                                <option value="" selected disabled>
+                                    اختر الخدمة
+                                </option>
+
+                                <option value="الكشف والتنظيف">الكشف والتنظيف</option>
+                                <option value="الحشو التجميلي">الحشو التجميلي</option>
+                                <option value="علاج الجذور">علاج الجذور</option>
+                                <option value="زراعة الأسنان">زراعة الأسنان</option>
+                                <option value="تجميل الأسنان">تجميل الأسنان</option>
+                                <option value="تقويم الأسنان">تقويم الأسنان</option>
+                                <option value="أسنان الأطفال">أسنان الأطفال</option>
+                                <option value="طوارئ الأسنان">طوارئ الأسنان</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+
+                                <label for="date">التاريخ المفضل *</label>
+
+                                <input
+                                    type="date"
+                                    id="date"
+                                    name="date"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="time">الوقت المفضل</label>
+
+                                <select id="time" name="time">
+
+                                    <option value="" selected disabled>
+                                        اختر الوقت
+                                    </option>
+
+                                    <option value="10 صباحًا">10 صباحًا</option>
+                                    <option value="11 صباحًا">11 صباحًا</option>
+                                    <option value="12 ظهرًا">12 ظهرًا</option>
+                                    <option value="1 ظهرًا">1 ظهرًا</option>
+                                    <option value="2 ظهرًا">2 ظهرًا</option>
+                                    <option value="3 عصرًا">3 عصرًا</option>
+                                    <option value="4 عصرًا">4 عصرًا</option>
+                                    <option value="5 مساءً">5 مساءً</option>
+                                    <option value="6 مساءً">6 مساءً</option>
+                                    <option value="7 مساءً">7 مساءً</option>
+                                    <option value="8 مساءً">8 مساءً</option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="message">رسالتك (اختياري)</label>
+
+                            <textarea
+                                id="message"
+                                name="message"
+                                placeholder="اكتب أي تفاصيل إضافية..."
+                            ></textarea>
+
+                        </div>
+
+
+                        <button type="submit" class="booking-btn">
+                            تأكيد طلب الحجز ←
+                        </button>
+
+                    </form>
+
+                    <div class="booking-note">
+                        ملحوظة: سيتم تأكيد الموعد من خلال العيادة بعد مراجعة طلب الحجز.
+                    </div>
+
+                </div>
+
+
+                <!-- Booking Illustration -->
+
+                <div class="booking-image">
+
+                    <div class="illustration">
+
+                        <div class="calendar">
+
+                            <div class="calendar-top"></div>
+
+                            <div class="calendar-grid">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                        </div>
+
+                        <div class="tooth">🦷</div>
+
+                    </div>
+
+
+                    <div class="image-text">
+
+                        <h3>موعدك مع ابتسامة أجمل</h3>
+
+                        <p>
+                            فريقنا الطبي جاهز لتقديم أفضل رعاية لأسنانك
+                            ومساعدتك في الحصول على ابتسامة صحية ومشرقة.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+        © 2026 عيادة ابتسامة - جميع الحقوق محفوظة
+    </footer>
+
+</body>
+</html>
